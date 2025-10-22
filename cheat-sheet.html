@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Cheat Sheet</title>
+    <link rel="stylesheet" href="lesson-style.css">
+    <style>
+        .cheat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .cheat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+        }
+        .cheat-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 8px;
+        }
+        .cheat-item {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 6px;
+        }
+        .cheat-item strong {
+            color: #764ba2;
+            font-family: 'Courier New', monospace;
+        }
+        .cheat-item p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back to Home</a>
+            <h1>📋 HTML & CSS Cheat Sheet</h1>
+            <p>Quick reference for common HTML tags and CSS properties</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🏷️ HTML Tags Reference</h2>
+            
+            <div class="cheat-grid">
+                <div class="cheat-card">
+                    <h3>Document Structure</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;!DOCTYPE html&gt;</strong>
+                        <p>Document type declaration</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;html&gt;</strong>
+                        <p>Root element</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;head&gt;</strong>
+                        <p>Document metadata</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;body&gt;</strong>
+                        <p>Document content</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;title&gt;</strong>
+                        <p>Page title</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;meta&gt;</strong>
+                        <p>Metadata (charset, viewport, etc.)</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Text Content</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;h1&gt; to &lt;h6&gt;</strong>
+                        <p>Headings (h1 largest, h6 smallest)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;p&gt;</strong>
+                        <p>Paragraph</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;strong&gt;</strong>
+                        <p>Bold/important text</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;em&gt;</strong>
+                        <p>Italic/emphasized text</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;br&gt;</strong>
+                        <p>Line break</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;hr&gt;</strong>
+                        <p>Horizontal rule/line</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Links & Media</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;a href="url"&gt;</strong>
+                        <p>Hyperlink</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;img src="url" alt="text"&gt;</strong>
+                        <p>Image</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;video&gt;</strong>
+                        <p>Video player</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;audio&gt;</strong>
+                        <p>Audio player</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Lists</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;ul&gt;</strong>
+                        <p>Unordered list (bullets)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;ol&gt;</strong>
+                        <p>Ordered list (numbers)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;li&gt;</strong>
+                        <p>List item</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;dl&gt;</strong>
+                        <p>Description list</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;dt&gt;</strong>
+                        <p>Description term</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;dd&gt;</strong>
+                        <p>Description definition</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Containers</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;div&gt;</strong>
+                        <p>Block-level container</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;span&gt;</strong>
+                        <p>Inline container</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;header&gt;</strong>
+                        <p>Header section</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;footer&gt;</strong>
+                        <p>Footer section</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;nav&gt;</strong>
+                        <p>Navigation section</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;section&gt;</strong>
+                        <p>Content section</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;article&gt;</strong>
+                        <p>Independent content</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;aside&gt;</strong>
+                        <p>Side content</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Forms</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;form&gt;</strong>
+                        <p>Form container</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;input&gt;</strong>
+                        <p>Input field</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;textarea&gt;</strong>
+                        <p>Multi-line text input</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;button&gt;</strong>
+                        <p>Clickable button</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;select&gt;</strong>
+                        <p>Dropdown list</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;option&gt;</strong>
+                        <p>Dropdown option</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;label&gt;</strong>
+                        <p>Input label</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Tables</h3>
+                    <div class="cheat-item">
+                        <strong>&lt;table&gt;</strong>
+                        <p>Table container</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;tr&gt;</strong>
+                        <p>Table row</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;td&gt;</strong>
+                        <p>Table cell</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;th&gt;</strong>
+                        <p>Table header cell</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;thead&gt;</strong>
+                        <p>Table header section</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>&lt;tbody&gt;</strong>
+                        <p>Table body section</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 CSS Properties Reference</h2>
+            
+            <div class="cheat-grid">
+                <div class="cheat-card">
+                    <h3>Text Styling</h3>
+                    <div class="cheat-item">
+                        <strong>color</strong>
+                        <p>Text color</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>font-size</strong>
+                        <p>Text size (px, em, rem)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>font-family</strong>
+                        <p>Font type</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>font-weight</strong>
+                        <p>Text thickness (normal, bold, 100-900)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>font-style</strong>
+                        <p>normal, italic, oblique</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>text-align</strong>
+                        <p>left, center, right, justify</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>text-decoration</strong>
+                        <p>none, underline, line-through</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>text-transform</strong>
+                        <p>uppercase, lowercase, capitalize</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>line-height</strong>
+                        <p>Space between lines</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>letter-spacing</strong>
+                        <p>Space between characters</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Box Model</h3>
+                    <div class="cheat-item">
+                        <strong>width</strong>
+                        <p>Element width</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>height</strong>
+                        <p>Element height</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>margin</strong>
+                        <p>Outer space (top right bottom left)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>padding</strong>
+                        <p>Inner space (top right bottom left)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>border</strong>
+                        <p>width style color</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>border-radius</strong>
+                        <p>Rounded corners</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>box-sizing</strong>
+                        <p>content-box, border-box</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Background</h3>
+                    <div class="cheat-item">
+                        <strong>background-color</strong>
+                        <p>Background color</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>background-image</strong>
+                        <p>url('image.jpg')</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>background-size</strong>
+                        <p>cover, contain, auto</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>background-position</strong>
+                        <p>center, top, bottom, left, right</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>background-repeat</strong>
+                        <p>repeat, no-repeat, repeat-x, repeat-y</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Display & Position</h3>
+                    <div class="cheat-item">
+                        <strong>display</strong>
+                        <p>block, inline, inline-block, flex, grid, none</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>position</strong>
+                        <p>static, relative, absolute, fixed, sticky</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>top, right, bottom, left</strong>
+                        <p>Position offset</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>z-index</strong>
+                        <p>Stacking order</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>float</strong>
+                        <p>left, right, none</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>clear</strong>
+                        <p>left, right, both, none</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Flexbox</h3>
+                    <div class="cheat-item">
+                        <strong>display: flex</strong>
+                        <p>Enable flexbox</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>flex-direction</strong>
+                        <p>row, column, row-reverse, column-reverse</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>justify-content</strong>
+                        <p>flex-start, center, space-between, space-around</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>align-items</strong>
+                        <p>flex-start, center, flex-end, stretch</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>flex-wrap</strong>
+                        <p>nowrap, wrap, wrap-reverse</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>gap</strong>
+                        <p>Space between flex items</p>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <h3>Effects</h3>
+                    <div class="cheat-item">
+                        <strong>opacity</strong>
+                        <p>0 (transparent) to 1 (opaque)</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>box-shadow</strong>
+                        <p>x y blur spread color</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>text-shadow</strong>
+                        <p>x y blur color</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>transform</strong>
+                        <p>rotate, scale, translate, skew</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>transition</strong>
+                        <p>property duration timing-function</p>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>cursor</strong>
+                        <p>pointer, default, text, move</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 CSS Selectors Quick Reference</h2>
+            <div class="attributes-list">
+                <div class="attribute-item">
+                    <strong>element</strong>
+                    <p>Selects all elements of that type</p>
+                    <code>p { color: blue; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>.class</strong>
+                    <p>Selects elements with that class</p>
+                    <code>.intro { font-size: 20px; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>#id</strong>
+                    <p>Selects element with that ID</p>
+                    <code>#header { background: gray; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>*</strong>
+                    <p>Selects all elements</p>
+                    <code>* { margin: 0; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>element element</strong>
+                    <p>Descendant selector</p>
+                    <code>div p { color: red; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>element > element</strong>
+                    <p>Direct child selector</p>
+                    <code>div > p { color: blue; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>element:hover</strong>
+                    <p>Hover state</p>
+                    <code>a:hover { color: red; }</code>
+                </div>
+                <div class="attribute-item">
+                    <strong>element:first-child</strong>
+                    <p>First child element</p>
+                    <code>li:first-child { font-weight: bold; }</code>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🔤 HTML Entities Quick Reference</h2>
+            <div class="content-box">
+                <p><strong>HTML entities</strong> display special characters. Use them to show HTML code as text or display symbols.</p>
+                
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>&amp;lt;</h4>
+                        <p>→ <strong>&lt;</strong> (less than)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;gt;</h4>
+                        <p>→ <strong>&gt;</strong> (greater than)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;amp;</h4>
+                        <p>→ <strong>&amp;</strong> (ampersand)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;quot;</h4>
+                        <p>→ <strong>"</strong> (quote)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;nbsp;</h4>
+                        <p>→ <strong> </strong> (space)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;copy;</h4>
+                        <p>→ <strong>©</strong> (copyright)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;reg;</h4>
+                        <p>→ <strong>®</strong> (registered)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;trade;</h4>
+                        <p>→ <strong>™</strong> (trademark)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;euro;</h4>
+                        <p>→ <strong>€</strong> (euro)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;pound;</h4>
+                        <p>→ <strong>£</strong> (pound)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;hearts;</h4>
+                        <p>→ <strong>♥</strong> (heart)</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;spades;</h4>
+                        <p>→ <strong>♠</strong> (spade)</p>
+                    </div>
+                </div>
+
+                <div class="info-box" style="margin-top: 20px;">
+                    <strong>💡 Note:</strong> Throughout this course, we use <code>&amp;lt;</code> and <code>&amp;gt;</code> to display HTML code as text in examples!
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="index.html" class="nav-btn">← Back to Home</a>
+        </footer>
+    </div>
+</body>
+</html>

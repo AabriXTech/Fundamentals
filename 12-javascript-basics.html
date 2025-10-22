@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>⚡ Lesson 12: JavaScript Basics</h1>
+            <p>Add interactivity to your websites</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🎯 What is JavaScript?</h2>
+            <div class="content-box">
+                <p>JavaScript makes websites interactive! While HTML provides structure and CSS provides style, JavaScript adds behavior and interactivity.</p>
+                
+                <h3>What Can JavaScript Do?</h3>
+                <ul>
+                    <li>✅ Respond to user clicks and interactions</li>
+                    <li>✅ Show/hide elements dynamically</li>
+                    <li>✅ Validate forms</li>
+                    <li>✅ Create animations</li>
+                    <li>✅ Fetch data from servers</li>
+                    <li>✅ Build entire web applications</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📝 Basic Syntax</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>1. Variables</h4>
+                    <pre><code>// Declare variables
+let name = "John";
+const age = 25;
+var city = "New York"; // Old way, use let/const instead
+
+// Change variable value
+name = "Jane"; // OK with let
+// age = 26; // ERROR! Can't change const</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>2. Data Types</h4>
+                    <pre><code>// String
+let text = "Hello World";
+
+// Number
+let number = 42;
+let decimal = 3.14;
+
+// Boolean
+let isTrue = true;
+let isFalse = false;
+
+// Array
+let colors = ["red", "green", "blue"];
+
+// Object
+let person = {
+    name: "John",
+    age: 30,
+    city: "NYC"
+};</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>3. Functions</h4>
+                    <pre><code>// Function declaration
+function greet(name) {
+    return "Hello, " + name + "!";
+}
+
+// Call the function
+let message = greet("John"); // "Hello, John!"
+
+// Arrow function (modern way)
+const add = (a, b) => {
+    return a + b;
+};
+
+// Short arrow function
+const multiply = (a, b) => a * b;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>4. Conditionals</h4>
+                    <pre><code>let age = 18;
+
+if (age >= 18) {
+    console.log("Adult");
+} else if (age >= 13) {
+    console.log("Teenager");
+} else {
+    console.log("Child");
+}
+
+// Ternary operator
+let status = age >= 18 ? "Adult" : "Minor";</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>5. Loops</h4>
+                    <pre><code>// For loop
+for (let i = 0; i < 5; i++) {
+    console.log(i); // 0, 1, 2, 3, 4
+}
+
+// While loop
+let count = 0;
+while (count < 5) {
+    console.log(count);
+    count++;
+}
+
+// For...of loop (arrays)
+let colors = ["red", "green", "blue"];
+for (let color of colors) {
+    console.log(color);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 DOM Manipulation</h2>
+            <div class="content-box">
+                <p>The DOM (Document Object Model) lets you interact with HTML elements using JavaScript.</p>
+
+                <div class="code-example">
+                    <h4>1. Selecting Elements</h4>
+                    <pre><code>// By ID
+let element = document.getElementById("myId");
+
+// By class (returns first match)
+let element = document.querySelector(".myClass");
+
+// By class (returns all matches)
+let elements = document.querySelectorAll(".myClass");
+
+// By tag name
+let paragraphs = document.getElementsByTagName("p");</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>2. Changing Content</h4>
+                    <pre><code>// Change text
+element.textContent = "New text";
+
+// Change HTML
+element.innerHTML = "&lt;strong&gt;Bold text&lt;/strong&gt;";
+
+// Change attribute
+element.setAttribute("src", "image.jpg");
+
+// Get attribute
+let src = element.getAttribute("src");</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>3. Changing Styles</h4>
+                    <pre><code>// Change single style
+element.style.color = "red";
+element.style.fontSize = "20px";
+element.style.backgroundColor = "blue";
+
+// Add/remove class
+element.classList.add("active");
+element.classList.remove("hidden");
+element.classList.toggle("show"); // Add if not present, remove if present
+
+// Check if has class
+if (element.classList.contains("active")) {
+    console.log("Element is active");
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>4. Creating Elements</h4>
+                    <pre><code>// Create new element
+let newDiv = document.createElement("div");
+newDiv.textContent = "Hello!";
+newDiv.classList.add("box");
+
+// Add to page
+document.body.appendChild(newDiv);
+
+// Insert before another element
+let parent = document.getElementById("container");
+let firstChild = parent.firstChild;
+parent.insertBefore(newDiv, firstChild);
+
+// Remove element
+element.remove();</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🖱️ Event Handling</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>1. Click Events</h4>
+                    <pre><code>// HTML
+&lt;button id="myBtn"&gt;Click Me&lt;/button&gt;
+
+// JavaScript
+let button = document.getElementById("myBtn");
+
+button.addEventListener("click", function() {
+    alert("Button clicked!");
+});
+
+// Or with arrow function
+button.addEventListener("click", () => {
+    console.log("Clicked!");
+});</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>2. Input Events</h4>
+                    <pre><code>// HTML
+&lt;input type="text" id="nameInput"&gt;
+
+// JavaScript
+let input = document.getElementById("nameInput");
+
+input.addEventListener("input", (e) => {
+    console.log("Current value:", e.target.value);
+});
+
+input.addEventListener("change", () => {
+    console.log("Input changed!");
+});</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>3. Mouse Events</h4>
+                    <pre><code>element.addEventListener("mouseenter", () => {
+    console.log("Mouse entered");
+});
+
+element.addEventListener("mouseleave", () => {
+    console.log("Mouse left");
+});
+
+element.addEventListener("mousemove", (e) => {
+    console.log("X:", e.clientX, "Y:", e.clientY);
+});</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>4. Form Events</h4>
+                    <pre><code>// HTML
+&lt;form id="myForm"&gt;
+    &lt;input type="text" name="username"&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+
+// JavaScript
+let form = document.getElementById("myForm");
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault(); // Prevent page reload
+    
+    let username = form.username.value;
+    console.log("Submitted:", username);
+});</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>💡 Practical Examples</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Example 1: Toggle Visibility</h4>
+                    <pre><code>&lt;button id="toggleBtn"&gt;Toggle&lt;/button&gt;
+&lt;div id="content"&gt;This content can be hidden&lt;/div&gt;
+
+&lt;script&gt;
+let btn = document.getElementById("toggleBtn");
+let content = document.getElementById("content");
+
+btn.addEventListener("click", () => {
+    content.classList.toggle("hidden");
+});
+&lt;/script&gt;
+
+&lt;style&gt;
+.hidden { display: none; }
+&lt;/style&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 2: Change Theme</h4>
+                    <pre><code>&lt;button id="themeBtn"&gt;Toggle Theme&lt;/button&gt;
+
+&lt;script&gt;
+let themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-theme");
+});
+&lt;/script&gt;
+
+&lt;style&gt;
+body {
+    background: white;
+    color: black;
+    transition: all 0.3s;
+}
+
+.dark-theme {
+    background: #1a1a1a;
+    color: white;
+}
+&lt;/style&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 3: Counter</h4>
+                    <pre><code>&lt;button id="decreaseBtn"&gt;-&lt;/button&gt;
+&lt;span id="count"&gt;0&lt;/span&gt;
+&lt;button id="increaseBtn"&gt;+&lt;/button&gt;
+
+&lt;script&gt;
+let count = 0;
+let countDisplay = document.getElementById("count");
+let decreaseBtn = document.getElementById("decreaseBtn");
+let increaseBtn = document.getElementById("increaseBtn");
+
+decreaseBtn.addEventListener("click", () => {
+    count--;
+    countDisplay.textContent = count;
+});
+
+increaseBtn.addEventListener("click", () => {
+    count++;
+    countDisplay.textContent = count;
+});
+&lt;/script&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 4: Form Validation</h4>
+                    <pre><code>&lt;form id="loginForm"&gt;
+    &lt;input type="email" id="email" placeholder="Email"&gt;
+    &lt;input type="password" id="password" placeholder="Password"&gt;
+    &lt;button type="submit"&gt;Login&lt;/button&gt;
+    &lt;div id="error"&gt;&lt;/div&gt;
+&lt;/form&gt;
+
+&lt;script&gt;
+let form = document.getElementById("loginForm");
+let error = document.getElementById("error");
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    
+    if (!email || !password) {
+        error.textContent = "Please fill all fields";
+        error.style.color = "red";
+        return;
+    }
+    
+    if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters";
+        error.style.color = "red";
+        return;
+    }
+    
+    error.textContent = "Login successful!";
+    error.style.color = "green";
+});
+&lt;/script&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 5: Modal Popup</h4>
+                    <pre><code>&lt;button id="openModal"&gt;Open Modal&lt;/button&gt;
+
+&lt;div id="modal" class="modal"&gt;
+    &lt;div class="modal-content"&gt;
+        &lt;span class="close"&gt;&times;&lt;/span&gt;
+        &lt;h2&gt;Modal Title&lt;/h2&gt;
+        &lt;p&gt;Modal content here&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+let openBtn = document.getElementById("openModal");
+let modal = document.getElementById("modal");
+let closeBtn = document.querySelector(".close");
+
+openBtn.addEventListener("click", () => {
+    modal.style.display = "flex";
+});
+
+closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+// Close when clicking outside
+modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+});
+&lt;/script&gt;
+
+&lt;style&gt;
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 30px;
+    cursor: pointer;
+}
+&lt;/style&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>JavaScript adds interactivity to websites</li>
+                <li>Use let and const for variables</li>
+                <li>Functions help organize code</li>
+                <li>DOM manipulation changes HTML/CSS with JS</li>
+                <li>Event listeners respond to user actions</li>
+                <li>Always test your code in the browser console</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="11-grid-guide.html" class="nav-btn">← Previous</a>
+            <a href="13-web-projects.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

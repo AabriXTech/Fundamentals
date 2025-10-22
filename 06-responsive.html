@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>📱 Lesson 6: Responsive Design</h1>
+            <p>Make your websites look great on all devices!</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🎯 What is Responsive Design?</h2>
+            <div class="content-box">
+                <p>Responsive design makes websites adapt to different screen sizes - from phones to tablets to desktops!</p>
+
+                <h3>Key Concepts:</h3>
+                <ul>
+                    <li>✅ Fluid layouts that adapt to screen size</li>
+                    <li>✅ Flexible images that scale properly</li>
+                    <li>✅ Media queries for different breakpoints</li>
+                    <li>✅ Mobile-first approach</li>
+                </ul>
+
+                <div class="info-box">
+                    <strong>💡 Always include this meta tag:</strong><br>
+                    <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📐 Media Queries</h2>
+            <div class="content-box">
+                <p>Media queries apply different styles based on screen size.</p>
+
+                <div class="code-example">
+                    <h4>Basic Media Query</h4>
+                    <pre><code>/* Default styles (mobile first) */
+.container {
+    width: 100%;
+    padding: 10px;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+        padding: 20px;
+    }
+}
+
+/* Desktop and up */
+@media (min-width: 1024px) {
+    .container {
+        width: 1000px;
+        padding: 30px;
+    }
+}</code></pre>
+                </div>
+
+                <h3>Common Breakpoints:</h3>
+                <div class="code-example">
+                    <pre><code>/* Mobile (default) */
+/* 0px and up */
+
+/* Tablet */
+@media (min-width: 768px) {
+    /* Styles for tablets */
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    /* Styles for desktops */
+}
+
+/* Large Desktop */
+@media (min-width: 1440px) {
+    /* Styles for large screens */
+}</code></pre>
+                </div>
+
+                <h3>Max-width Queries:</h3>
+                <div class="code-example">
+                    <pre><code>/* Desktop first approach */
+.sidebar {
+    width: 300px;
+    float: left;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        float: none;
+    }
+}</code></pre>
+                </div>
+
+                <h3>Range Queries:</h3>
+                <div class="code-example">
+                    <pre><code>/* Only tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .container {
+        width: 750px;
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🖼️ Responsive Images</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Fluid Images</h4>
+                    <pre><code>img {
+    max-width: 100%;
+    height: auto;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Background Images</h4>
+                    <pre><code>.hero {
+    background-image: url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 250px;
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Picture Element (Different Images)</h4>
+                    <pre><code>&lt;picture&gt;
+    &lt;source media="(min-width: 1024px)" srcset="large.jpg"&gt;
+    &lt;source media="(min-width: 768px)" srcset="medium.jpg"&gt;
+    &lt;img src="small.jpg" alt="Responsive image"&gt;
+&lt;/picture&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📱 Mobile-First Approach</h2>
+            <div class="content-box">
+                <p>Start with mobile styles, then add complexity for larger screens!</p>
+
+                <div class="code-example">
+                    <h4>Mobile-First Navigation</h4>
+                    <pre><code>/* Mobile styles (default) */
+.nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-item {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+    .nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .nav-item {
+        border-bottom: none;
+        padding: 10px 20px;
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Mobile-First Grid</h4>
+                    <pre><code>/* Mobile: 1 column */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 Responsive Typography</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Responsive Font Sizes</h4>
+                    <pre><code>/* Mobile */
+h1 {
+    font-size: 28px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+    
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 48px;
+    }
+    
+    p {
+        font-size: 20px;
+        line-height: 1.7;
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Using clamp() for Fluid Typography</h4>
+                    <pre><code>h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    /* min: 28px, preferred: 5vw, max: 48px */
+}
+
+p {
+    font-size: clamp(16px, 2vw, 20px);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 Complete Responsive Examples</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Responsive Card Layout</h4>
+                    <pre><code>/* Mobile: Stack cards */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) {
+    .cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1024px) {
+    .card {
+        flex: 1 1 calc(33.333% - 20px);
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Responsive Navigation</h4>
+                    <pre><code>/* Mobile: Hamburger menu */
+.nav {
+    position: relative;
+}
+
+.nav-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 24px;
+}
+
+.nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+}
+
+.nav-menu.active {
+    display: flex;
+}
+
+/* Desktop: Horizontal menu */
+@media (min-width: 768px) {
+    .nav-toggle {
+        display: none;
+    }
+    
+    .nav-menu {
+        display: flex !important;
+        flex-direction: row;
+        position: static;
+        width: auto;
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Responsive Hero Section</h4>
+                    <pre><code>/* Mobile */
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 30px;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 80px 40px;
+        text-align: left;
+    }
+    
+    .hero-image {
+        width: 50%;
+        max-width: 500px;
+        margin: 0 40px 0 0;
+    }
+    
+    .hero-content {
+        width: 50%;
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🛠️ Responsive Design Tips</h2>
+            <div class="content-box">
+                <h3>Best Practices:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>1. Mobile First</h4>
+                        <p>Start with mobile styles, add desktop features</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>2. Test on Real Devices</h4>
+                        <p>Use browser dev tools and actual phones/tablets</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>3. Use Relative Units</h4>
+                        <p>Use %, em, rem instead of fixed px when possible</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>4. Touch-Friendly</h4>
+                        <p>Make buttons at least 44x44px for easy tapping</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>5. Optimize Images</h4>
+                        <p>Use appropriate sizes and formats for each device</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>6. Test Performance</h4>
+                        <p>Mobile users often have slower connections</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>Always include viewport meta tag</li>
+                <li>Use media queries for different screen sizes</li>
+                <li>Common breakpoints: 768px (tablet), 1024px (desktop)</li>
+                <li>Mobile-first approach is recommended</li>
+                <li>Make images fluid with max-width: 100%</li>
+                <li>Test on multiple devices and screen sizes</li>
+                <li>Use flexbox and grid for flexible layouts</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="05-layout.html" class="nav-btn">← Previous</a>
+            <a href="07-practice.html" class="nav-btn next">Practice Projects →</a>
+        </footer>
+    </div>
+</body>
+</html>

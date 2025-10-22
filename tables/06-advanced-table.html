@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Table with Colspan & Rowspan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        /* Advanced Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border: 2px solid #ddd;
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            font-weight: 600;
+        }
+
+        .header-main {
+            background: #764ba2;
+            font-size: 18px;
+        }
+
+        .sub-header {
+            background: #667eea;
+        }
+
+        .category {
+            background: #f5f5f5;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        tbody tr:hover {
+            background-color: #f5f5ff;
+        }
+
+        .total {
+            background: #fff3cd;
+            font-weight: bold;
+        }
+
+        .code-section {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        .code-section h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        code {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+
+        .note {
+            background: #d1ecf1;
+            border-left: 4px solid #0c5460;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .nav-links {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #f0f0f0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .nav-links a {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Table 6: Advanced Table (Colspan & Rowspan)</h1>
+        <p class="description">Complex table using colspan and rowspan to merge cells. Perfect for schedules, reports, and complex data.</p>
+
+        <div class="note">
+            <strong>📝 Key Concepts:</strong><br>
+            • <strong>colspan</strong> - Merges cells horizontally (across columns)<br>
+            • <strong>rowspan</strong> - Merges cells vertically (across rows)
+        </div>
+
+        <h2>Quarterly Sales Report</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th class="header-main" colspan="5">2025 Sales Report</th>
+                </tr>
+                <tr>
+                    <th rowspan="2">Region</th>
+                    <th colspan="3">Quarters</th>
+                    <th rowspan="2">Total</th>
+                </tr>
+                <tr class="sub-header">
+                    <th>Q1</th>
+                    <th>Q2</th>
+                    <th>Q3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="category">North America</td>
+                    <td>$125,000</td>
+                    <td>$150,000</td>
+                    <td>$175,000</td>
+                    <td><strong>$450,000</strong></td>
+                </tr>
+                <tr>
+                    <td class="category">Europe</td>
+                    <td>$95,000</td>
+                    <td>$110,000</td>
+                    <td>$130,000</td>
+                    <td><strong>$335,000</strong></td>
+                </tr>
+                <tr>
+                    <td class="category">Asia</td>
+                    <td>$80,000</td>
+                    <td>$100,000</td>
+                    <td>$120,000</td>
+                    <td><strong>$300,000</strong></td>
+                </tr>
+                <tr class="total">
+                    <td>Total</td>
+                    <td>$300,000</td>
+                    <td>$360,000</td>
+                    <td>$425,000</td>
+                    <td>$1,085,000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 style="margin-top: 40px;">Class Schedule</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 AM</td>
+                    <td rowspan="2">Math<br><small>Room 101</small></td>
+                    <td>English</td>
+                    <td rowspan="2">Math<br><small>Room 101</small></td>
+                    <td>English</td>
+                    <td rowspan="2">Math<br><small>Room 101</small></td>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Science</td>
+                    <td>Science</td>
+                </tr>
+                <tr>
+                    <td>11:00 AM</td>
+                    <td colspan="5" style="background: #fff3cd;">Lunch Break</td>
+                </tr>
+                <tr>
+                    <td>12:00 PM</td>
+                    <td>History</td>
+                    <td rowspan="2">Lab<br><small>Room 205</small></td>
+                    <td>History</td>
+                    <td rowspan="2">Lab<br><small>Room 205</small></td>
+                    <td>History</td>
+                </tr>
+                <tr>
+                    <td>1:00 PM</td>
+                    <td>Art</td>
+                    <td>Art</td>
+                    <td>Art</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="code-section">
+            <h3>HTML Code (Colspan Example):</h3>
+            <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th colspan="5"&gt;2025 Sales Report&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Region&lt;/th&gt;
+        &lt;th colspan="3"&gt;Quarters&lt;/th&gt;
+        &lt;th&gt;Total&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;North America&lt;/td&gt;
+        &lt;td&gt;$125,000&lt;/td&gt;
+        &lt;td&gt;$150,000&lt;/td&gt;
+        &lt;td&gt;$175,000&lt;/td&gt;
+        &lt;td&gt;$450,000&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        </div>
+
+        <div class="code-section">
+            <h3>HTML Code (Rowspan Example):</h3>
+            <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;td&gt;9:00 AM&lt;/td&gt;
+        &lt;td rowspan="2"&gt;Math&lt;br&gt;Room 101&lt;/td&gt;
+        &lt;td&gt;English&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;10:00 AM&lt;/td&gt;
+        &lt;!-- Math cell spans here --&gt;
+        &lt;td&gt;Science&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        </div>
+
+        <div class="code-section">
+            <h3>Key Attributes:</h3>
+            <pre><code>/* Colspan - Merge cells horizontally */
+&lt;td colspan="3"&gt;Spans 3 columns&lt;/td&gt;
+
+/* Rowspan - Merge cells vertically */
+&lt;td rowspan="2"&gt;Spans 2 rows&lt;/td&gt;
+
+/* Combine both */
+&lt;td colspan="2" rowspan="2"&gt;Spans 2x2 grid&lt;/td&gt;</code></pre>
+        </div>
+
+        <div class="nav-links">
+            <a href="05-data-table.html">← Previous: Data Table</a>
+            <a href="index.html">View All Tables →</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Styling</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>🎨 Lesson 4: Advanced CSS Styling</h1>
+            <p>Master gradients, shadows, transforms, animations, and more!</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🌈 Gradients</h2>
+            <div class="content-box">
+                <h3>Linear Gradients:</h3>
+                <div class="code-example">
+                    <pre><code>/* Simple gradient */
+.box1 {
+    background: linear-gradient(red, blue);
+}
+
+/* Gradient with direction */
+.box2 {
+    background: linear-gradient(to right, red, blue);
+}
+
+/* Gradient with angle */
+.box3 {
+    background: linear-gradient(45deg, red, blue);
+}
+
+/* Multiple colors */
+.box4 {
+    background: linear-gradient(red, yellow, green, blue);
+}
+
+/* Color stops */
+.box5 {
+    background: linear-gradient(red 0%, yellow 50%, green 100%);
+}
+
+/* Beautiful gradient */
+.box6 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}</code></pre>
+                </div>
+
+                <h3>Radial Gradients:</h3>
+                <div class="code-example">
+                    <pre><code>/* Simple radial */
+.circle1 {
+    background: radial-gradient(red, blue);
+}
+
+/* Positioned radial */
+.circle2 {
+    background: radial-gradient(circle at top left, red, blue);
+}
+
+/* Ellipse gradient */
+.circle3 {
+    background: radial-gradient(ellipse, red, yellow, green);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>✨ Shadows & Effects</h2>
+            <div class="content-box">
+                <h3>Box Shadow:</h3>
+                <div class="code-example">
+                    <pre><code>/* Basic shadow */
+.card1 {
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+
+/* Multiple shadows */
+.card2 {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1),
+                0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* Inset shadow */
+.card3 {
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Glow effect */
+.card4 {
+    box-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
+}
+
+/* 3D effect */
+.card5 {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2),
+                0 6px 6px rgba(0,0,0,0.15);
+}</code></pre>
+                </div>
+
+                <h3>Text Shadow:</h3>
+                <div class="code-example">
+                    <pre><code>/* Basic text shadow */
+.text1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Glow text */
+.text2 {
+    text-shadow: 0 0 10px #fff,
+                 0 0 20px #fff,
+                 0 0 30px #667eea;
+}
+
+/* 3D text */
+.text3 {
+    text-shadow: 1px 1px 0 #ccc,
+                 2px 2px 0 #bbb,
+                 3px 3px 0 #aaa;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🔄 Transforms</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Rotate */
+.rotate {
+    transform: rotate(45deg);
+}
+
+/* Scale */
+.scale {
+    transform: scale(1.5);
+}
+
+/* Translate (move) */
+.translate {
+    transform: translate(50px, 100px);
+}
+
+/* Skew */
+.skew {
+    transform: skew(10deg, 5deg);
+}
+
+/* Multiple transforms */
+.combo {
+    transform: rotate(45deg) scale(1.2) translate(10px, 10px);
+}
+
+/* 3D transforms */
+.rotate3d {
+    transform: rotateX(45deg) rotateY(45deg);
+}
+
+/* Perspective */
+.perspective {
+    perspective: 1000px;
+}
+
+.child {
+    transform: rotateY(45deg);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎬 Transitions</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Simple transition */
+.button {
+    background: blue;
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background: red;
+}
+
+/* Multiple properties */
+.box {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    transition: width 0.3s, height 0.3s, background 0.3s;
+}
+
+.box:hover {
+    width: 200px;
+    height: 200px;
+    background: red;
+}
+
+/* All properties */
+.card {
+    transition: all 0.3s ease;
+}
+
+/* Different timing functions */
+.ease { transition: all 0.3s ease; }
+.linear { transition: all 0.3s linear; }
+.ease-in { transition: all 0.3s ease-in; }
+.ease-out { transition: all 0.3s ease-out; }
+.ease-in-out { transition: all 0.3s ease-in-out; }
+
+/* Cubic bezier (custom) */
+.custom {
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Delay */
+.delayed {
+    transition: all 0.3s ease 0.5s; /* 0.5s delay */
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎭 Animations</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Fade In Animation</h4>
+                    <pre><code>@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.element {
+    animation: fadeIn 1s ease;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Slide In Animation</h4>
+                    <pre><code>@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.element {
+    animation: slideIn 0.5s ease-out;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Bounce Animation</h4>
+                    <pre><code>@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.element {
+    animation: bounce 1s infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Rotate Animation</h4>
+                    <pre><code>@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner {
+    animation: rotate 2s linear infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Pulse Animation</h4>
+                    <pre><code>@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.button {
+    animation: pulse 1s ease infinite;
+}</code></pre>
+                </div>
+
+                <h3>Animation Properties:</h3>
+                <div class="code-example">
+                    <pre><code>/* All animation properties */
+.element {
+    animation-name: fadeIn;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+    animation-delay: 0.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+}
+
+/* Shorthand */
+.element {
+    animation: fadeIn 2s ease 0.5s infinite alternate forwards;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 Pseudo-classes</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Hover */
+a:hover {
+    color: red;
+}
+
+/* Active (being clicked) */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Focus (selected input) */
+input:focus {
+    border-color: blue;
+    outline: none;
+}
+
+/* First child */
+li:first-child {
+    font-weight: bold;
+}
+
+/* Last child */
+li:last-child {
+    border-bottom: none;
+}
+
+/* Nth child */
+li:nth-child(odd) {
+    background: #f0f0f0;
+}
+
+li:nth-child(even) {
+    background: white;
+}
+
+li:nth-child(3) {
+    color: red;
+}
+
+/* Not selector */
+p:not(.special) {
+    color: gray;
+}
+
+/* Checked (for checkboxes/radio) */
+input:checked {
+    background: green;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 Advanced Selectors</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Attribute selectors */
+a[href] { color: blue; }
+a[href="https://example.com"] { color: red; }
+a[href^="https"] { color: green; } /* Starts with */
+a[href$=".pdf"] { color: purple; } /* Ends with */
+a[href*="example"] { color: orange; } /* Contains */
+
+/* Adjacent sibling */
+h2 + p {
+    font-size: 18px;
+}
+
+/* General sibling */
+h2 ~ p {
+    color: gray;
+}
+
+/* Child combinator */
+div > p {
+    margin: 0;
+}
+
+/* Pseudo-elements */
+p::first-line {
+    font-weight: bold;
+}
+
+p::first-letter {
+    font-size: 2em;
+    color: red;
+}
+
+p::before {
+    content: "→ ";
+    color: blue;
+}
+
+p::after {
+    content: " ←";
+    color: blue;
+}
+
+/* Selection styling */
+::selection {
+    background: yellow;
+    color: black;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎪 Filters</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Blur */
+.blur {
+    filter: blur(5px);
+}
+
+/* Brightness */
+.bright {
+    filter: brightness(150%);
+}
+
+/* Contrast */
+.contrast {
+    filter: contrast(200%);
+}
+
+/* Grayscale */
+.grayscale {
+    filter: grayscale(100%);
+}
+
+/* Sepia */
+.sepia {
+    filter: sepia(100%);
+}
+
+/* Hue rotate */
+.hue {
+    filter: hue-rotate(90deg);
+}
+
+/* Invert */
+.invert {
+    filter: invert(100%);
+}
+
+/* Saturate */
+.saturate {
+    filter: saturate(200%);
+}
+
+/* Multiple filters */
+.combo {
+    filter: blur(2px) brightness(120%) contrast(110%);
+}
+
+/* Hover effect */
+img {
+    filter: grayscale(100%);
+    transition: filter 0.3s;
+}
+
+img:hover {
+    filter: grayscale(0%);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎁 CSS Variables</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Define variables */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --spacing: 20px;
+    --border-radius: 10px;
+}
+
+/* Use variables */
+.button {
+    background: var(--primary-color);
+    padding: var(--spacing);
+    border-radius: var(--border-radius);
+}
+
+.card {
+    background: var(--secondary-color);
+    margin: var(--spacing);
+}
+
+/* Fallback value */
+.element {
+    color: var(--text-color, black);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>Gradients create beautiful color transitions</li>
+                <li>Shadows add depth and dimension</li>
+                <li>Transforms move, rotate, and scale elements</li>
+                <li>Transitions smooth property changes</li>
+                <li>Animations create complex motion effects</li>
+                <li>Pseudo-classes style different states</li>
+                <li>Filters apply visual effects</li>
+                <li>CSS variables make code reusable</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="03-html-elements.html" class="nav-btn">← Previous</a>
+            <a href="05-layout.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

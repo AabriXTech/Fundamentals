@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Flexbox Guide</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>💪 Lesson 10: Complete Flexbox Guide</h1>
+            <p>Master flexbox with 20+ practical examples</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>📦 Flexbox Container Properties</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>1. Display Flex</h4>
+                    <pre><code>.container {
+    display: flex;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>2. Flex Direction - Row</h4>
+                    <pre><code>.container {
+    display: flex;
+    flex-direction: row; /* default */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>3. Flex Direction - Column</h4>
+                    <pre><code>.container {
+    display: flex;
+    flex-direction: column;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>4. Justify Content - Center</h4>
+                    <pre><code>.container {
+    display: flex;
+    justify-content: center;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>5. Justify Content - Space Between</h4>
+                    <pre><code>.container {
+    display: flex;
+    justify-content: space-between;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>6. Justify Content - Space Around</h4>
+                    <pre><code>.container {
+    display: flex;
+    justify-content: space-around;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>7. Justify Content - Space Evenly</h4>
+                    <pre><code>.container {
+    display: flex;
+    justify-content: space-evenly;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>8. Align Items - Center</h4>
+                    <pre><code>.container {
+    display: flex;
+    align-items: center;
+    height: 300px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>9. Align Items - Flex Start</h4>
+                    <pre><code>.container {
+    display: flex;
+    align-items: flex-start;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>10. Align Items - Flex End</h4>
+                    <pre><code>.container {
+    display: flex;
+    align-items: flex-end;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>11. Flex Wrap</h4>
+                    <pre><code>.container {
+    display: flex;
+    flex-wrap: wrap;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>12. Gap Between Items</h4>
+                    <pre><code>.container {
+    display: flex;
+    gap: 20px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 Practical Flexbox Examples</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Example 1: Horizontal Navigation</h4>
+                    <pre><code>&lt;nav class="navbar"&gt;
+    &lt;div class="logo"&gt;Logo&lt;/div&gt;
+    &lt;ul class="nav-links"&gt;
+        &lt;li&gt;Home&lt;/li&gt;
+        &lt;li&gt;About&lt;/li&gt;
+        &lt;li&gt;Contact&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 2: Centered Content</h4>
+                    <pre><code>&lt;div class="center-box"&gt;
+    &lt;div class="content"&gt;Centered!&lt;/div&gt;
+&lt;/div&gt;
+
+.center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 3: Card Grid</h4>
+                    <pre><code>&lt;div class="card-container"&gt;
+    &lt;div class="card"&gt;Card 1&lt;/div&gt;
+    &lt;div class="card"&gt;Card 2&lt;/div&gt;
+    &lt;div class="card"&gt;Card 3&lt;/div&gt;
+&lt;/div&gt;
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 4: Sidebar Layout</h4>
+                    <pre><code>&lt;div class="layout"&gt;
+    &lt;aside class="sidebar"&gt;Sidebar&lt;/aside&gt;
+    &lt;main class="main"&gt;Main Content&lt;/main&gt;
+&lt;/div&gt;
+
+.layout {
+    display: flex;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 250px;
+    background: #f5f5f5;
+}
+
+.main {
+    flex: 1;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 5: Footer with Columns</h4>
+                    <pre><code>&lt;footer class="footer"&gt;
+    &lt;div class="col"&gt;Column 1&lt;/div&gt;
+    &lt;div class="col"&gt;Column 2&lt;/div&gt;
+    &lt;div class="col"&gt;Column 3&lt;/div&gt;
+&lt;/footer&gt;
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background: #333;
+    color: white;
+}
+
+.col {
+    flex: 1;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 6: Equal Height Cards</h4>
+                    <pre><code>&lt;div class="cards"&gt;
+    &lt;div class="card"&gt;
+        &lt;h3&gt;Title&lt;/h3&gt;
+        &lt;p&gt;Short text&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="card"&gt;
+        &lt;h3&gt;Title&lt;/h3&gt;
+        &lt;p&gt;Much longer text that spans multiple lines&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 7: Sticky Footer</h4>
+                    <pre><code>&lt;body&gt;
+    &lt;header&gt;Header&lt;/header&gt;
+    &lt;main&gt;Content&lt;/main&gt;
+    &lt;footer&gt;Footer&lt;/footer&gt;
+&lt;/body&gt;
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 8: Image Gallery</h4>
+                    <pre><code>&lt;div class="gallery"&gt;
+    &lt;img src="1.jpg"&gt;
+    &lt;img src="2.jpg"&gt;
+    &lt;img src="3.jpg"&gt;
+&lt;/div&gt;
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery img {
+    flex: 1 1 200px;
+    height: 200px;
+    object-fit: cover;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 9: Button Group</h4>
+                    <pre><code>&lt;div class="btn-group"&gt;
+    &lt;button&gt;Left&lt;/button&gt;
+    &lt;button&gt;Center&lt;/button&gt;
+    &lt;button&gt;Right&lt;/button&gt;
+&lt;/div&gt;
+
+.btn-group {
+    display: flex;
+    gap: 0;
+}
+
+.btn-group button {
+    flex: 1;
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+}
+
+.btn-group button:first-child {
+    border-radius: 5px 0 0 5px;
+}
+
+.btn-group button:last-child {
+    border-radius: 0 5px 5px 0;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example 10: Pricing Cards</h4>
+                    <pre><code>&lt;div class="pricing"&gt;
+    &lt;div class="price-card"&gt;Basic&lt;/div&gt;
+    &lt;div class="price-card featured"&gt;Pro&lt;/div&gt;
+    &lt;div class="price-card"&gt;Enterprise&lt;/div&gt;
+&lt;/div&gt;
+
+.pricing {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.price-card {
+    flex: 1;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+}
+
+.featured {
+    transform: scale(1.1);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 Flexbox Item Properties</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Flex Grow</h4>
+                    <pre><code>.item {
+    flex-grow: 1; /* Takes remaining space */
+}
+
+.item-double {
+    flex-grow: 2; /* Takes twice as much space */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Flex Shrink</h4>
+                    <pre><code>.item {
+    flex-shrink: 1; /* Can shrink if needed */
+}
+
+.no-shrink {
+    flex-shrink: 0; /* Won't shrink */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Flex Basis</h4>
+                    <pre><code>.item {
+    flex-basis: 200px; /* Starting width */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Flex Shorthand</h4>
+                    <pre><code>.item {
+    flex: 1 0 200px;
+    /* grow shrink basis */
+}
+
+.item-equal {
+    flex: 1; /* Equal width items */
+}
+
+.item-fixed {
+    flex: 0 0 300px; /* Fixed width */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Align Self</h4>
+                    <pre><code>.container {
+    display: flex;
+    align-items: flex-start;
+}
+
+.special-item {
+    align-self: flex-end; /* Override container alignment */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Order</h4>
+                    <pre><code>.item-1 { order: 2; }
+.item-2 { order: 1; }
+.item-3 { order: 3; }
+
+/* Visual order: item-2, item-1, item-3 */</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📱 Responsive Flexbox</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Responsive Card Layout</h4>
+                    <pre><code>/* Mobile: Stack vertically */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) {
+    .cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1024px) {
+    .card {
+        flex: 1 1 calc(33.333% - 20px);
+    }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Responsive Navigation</h4>
+                    <pre><code>/* Mobile */
+.nav {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="09-css-animations.html" class="nav-btn">← Previous</a>
+            <a href="11-grid-guide.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

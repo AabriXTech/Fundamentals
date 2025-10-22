@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations & Effects</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>🎬 Lesson 9: CSS Animations & Effects</h1>
+            <p>Create stunning animations and visual effects</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🎭 Keyframe Animations</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Fade In Animation</h4>
+                    <pre><code>@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.element {
+    animation: fadeIn 1s ease-in;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Slide In from Left</h4>
+                    <pre><code>@keyframes slideInLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.element {
+    animation: slideInLeft 0.5s ease-out;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Bounce Animation</h4>
+                    <pre><code>@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+.element {
+    animation: bounce 2s infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Rotate 360</h4>
+                    <pre><code>@keyframes rotate360 {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.spinner {
+    animation: rotate360 2s linear infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Pulse Effect</h4>
+                    <pre><code>@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.button {
+    animation: pulse 1.5s ease-in-out infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Shake Animation</h4>
+                    <pre><code>@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+    20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+
+.error {
+    animation: shake 0.5s;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Typing Effect</h4>
+                    <pre><code>@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.typewriter {
+    overflow: hidden;
+    border-right: 2px solid;
+    white-space: nowrap;
+    animation: typing 3s steps(40) 1s, blink 0.5s step-end infinite;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Flip Card</h4>
+                    <pre><code>.flip-card {
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+    backface-visibility: hidden;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>✨ Hover Effects</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Glow on Hover</h4>
+                    <pre><code>.button {
+    transition: box-shadow 0.3s;
+}
+
+.button:hover {
+    box-shadow: 0 0 20px rgba(102, 126, 234, 0.8),
+                0 0 40px rgba(102, 126, 234, 0.6);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Underline Slide</h4>
+                    <pre><code>.link {
+    position: relative;
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #667eea;
+    transition: width 0.3s;
+}
+
+.link:hover::after {
+    width: 100%;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Scale Up</h4>
+                    <pre><code>.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Rotate on Hover</h4>
+                    <pre><code>.icon {
+    transition: transform 0.3s;
+}
+
+.icon:hover {
+    transform: rotate(15deg);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Color Change</h4>
+                    <pre><code>.button {
+    background: #667eea;
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 Loading Animations</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Spinner</h4>
+                    <pre><code>&lt;div class="spinner"&gt;&lt;/div&gt;
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Dots Loading</h4>
+                    <pre><code>&lt;div class="dots"&gt;
+    &lt;span&gt;&lt;/span&gt;
+    &lt;span&gt;&lt;/span&gt;
+    &lt;span&gt;&lt;/span&gt;
+&lt;/div&gt;
+
+.dots span {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #667eea;
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out;
+}
+
+.dots span:nth-child(1) { animation-delay: -0.32s; }
+.dots span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1); }
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Progress Bar</h4>
+                    <pre><code>&lt;div class="progress"&gt;
+    &lt;div class="progress-bar"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+.progress {
+    width: 100%;
+    height: 20px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    animation: loading 2s ease-in-out infinite;
+}
+
+@keyframes loading {
+    0% { width: 0%; }
+    50% { width: 70%; }
+    100% { width: 100%; }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🌟 Text Effects</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Gradient Text</h4>
+                    <pre><code>.gradient-text {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Glowing Text</h4>
+                    <pre><code>.glow {
+    color: white;
+    text-shadow: 0 0 10px #fff,
+                 0 0 20px #fff,
+                 0 0 30px #667eea,
+                 0 0 40px #667eea;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>3D Text</h4>
+                    <pre><code>.text-3d {
+    color: #667eea;
+    text-shadow: 1px 1px 0 #764ba2,
+                 2px 2px 0 #764ba2,
+                 3px 3px 0 #764ba2,
+                 4px 4px 0 #764ba2,
+                 5px 5px 10px rgba(0,0,0,0.3);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Animated Gradient Text</h4>
+                    <pre><code>.animated-gradient {
+    background: linear-gradient(90deg, #667eea, #764ba2, #667eea);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient 3s linear infinite;
+}
+
+@keyframes gradient {
+    to { background-position: 200% center; }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎪 Advanced Effects</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Parallax Effect</h4>
+                    <pre><code>.parallax {
+    background-image: url('bg.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    min-height: 500px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Glassmorphism</h4>
+                    <pre><code>.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Neumorphism</h4>
+                    <pre><code>.neuro {
+    background: #e0e0e0;
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px #bebebe,
+                -8px -8px 16px #ffffff;
+}
+
+.neuro:active {
+    box-shadow: inset 8px 8px 16px #bebebe,
+                inset -8px -8px 16px #ffffff;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Ripple Effect</h4>
+                    <pre><code>.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ripple 0.6s ease-out;
+}
+
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="08-how-to-create.html" class="nav-btn">← Previous</a>
+            <a href="10-flexbox-guide.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

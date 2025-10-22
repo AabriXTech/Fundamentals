@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics - Learning Guide</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back to Home</a>
+            <h1>📝 Lesson 1: HTML Basics</h1>
+            <p>Learn the foundation of web development</p>
+        </header>
+
+        <nav class="lesson-nav">
+            <a href="#what-is-html">What is HTML?</a>
+            <a href="#structure">HTML Structure</a>
+            <a href="#tags">HTML Tags</a>
+            <a href="#attributes">Attributes</a>
+            <a href="#entities">HTML Entities</a>
+            <a href="#practice">Practice</a>
+        </nav>
+
+        <section id="what-is-html" class="lesson-section">
+            <h2>🎯 What is HTML?</h2>
+            <div class="content-box">
+                <p><strong>HTML (HyperText Markup Language)</strong> is the standard language for creating web pages. It's not a programming language—it's a <em>markup language</em> that tells browsers how to structure content.</p>
+                
+                <h3>Key Concepts:</h3>
+                <ul>
+                    <li><strong>HyperText:</strong> Text that links to other text</li>
+                    <li><strong>Markup:</strong> Tags that define elements</li>
+                    <li><strong>Language:</strong> Set of rules and syntax</li>
+                </ul>
+
+                <div class="info-box">
+                    <strong>💡 Fun Fact:</strong> HTML was created by Tim Berners-Lee in 1991!
+                </div>
+            </div>
+        </section>
+
+        <section id="structure" class="lesson-section">
+            <h2>🏗️ Basic HTML Structure</h2>
+            <div class="content-box">
+                <p>Every HTML document follows this basic structure:</p>
+                
+                <div class="code-example">
+                    <h4>Example: Basic HTML Document</h4>
+                    <div class="info-box" style="margin-bottom: 15px;">
+                        <strong>📝 Note:</strong> In the code below, we use <code>&amp;lt;</code> and <code>&amp;gt;</code> (HTML entities) to <em>display</em> the code as text. These are special codes that show the actual characters <code>&lt;</code> and <code>&gt;</code> instead of being interpreted as HTML tags. You'll learn more about HTML entities below!
+                    </div>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Webpage&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;This is my first webpage.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+
+                <h3>Breaking It Down:</h3>
+                <div class="breakdown">
+                    <div class="breakdown-item">
+                        <strong>&lt;!DOCTYPE html&gt;</strong>
+                        <p>Tells the browser this is an HTML5 document</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>&lt;html&gt;</strong>
+                        <p>Root element that contains all other elements</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>&lt;head&gt;</strong>
+                        <p>Contains metadata (info about the page)</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>&lt;title&gt;</strong>
+                        <p>Sets the page title (shown in browser tab)</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>&lt;body&gt;</strong>
+                        <p>Contains all visible content on the page</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tags" class="lesson-section">
+            <h2>🏷️ HTML Tags</h2>
+            <div class="content-box">
+                <p>HTML uses <strong>tags</strong> to mark up content. Most tags come in pairs:</p>
+                
+                <div class="tag-example">
+                    <code>&lt;tagname&gt;Content goes here&lt;/tagname&gt;</code>
+                </div>
+
+                <h3>Common HTML Tags:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>Headings</h4>
+                        <code>&lt;h1&gt; to &lt;h6&gt;</code>
+                        <p>Six levels of headings, h1 being largest</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;h1&gt;Main Title&lt;/h1&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Paragraph</h4>
+                        <code>&lt;p&gt;</code>
+                        <p>Defines a paragraph of text</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Link</h4>
+                        <code>&lt;a&gt;</code>
+                        <p>Creates a hyperlink</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;a href="page.html"&gt;Click me&lt;/a&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Image</h4>
+                        <code>&lt;img&gt;</code>
+                        <p>Embeds an image (self-closing)</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;img src="photo.jpg" alt="Description"&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Division</h4>
+                        <code>&lt;div&gt;</code>
+                        <p>Container for grouping elements</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;div&gt;Content here&lt;/div&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Span</h4>
+                        <code>&lt;span&gt;</code>
+                        <p>Inline container for text</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;span&gt;Inline text&lt;/span&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>List (Unordered)</h4>
+                        <code>&lt;ul&gt; &lt;li&gt;</code>
+                        <p>Creates a bullet list</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;ul&gt;<br>&nbsp;&nbsp;&lt;li&gt;Item 1&lt;/li&gt;<br>&lt;/ul&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>List (Ordered)</h4>
+                        <code>&lt;ol&gt; &lt;li&gt;</code>
+                        <p>Creates a numbered list</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;ol&gt;<br>&nbsp;&nbsp;&lt;li&gt;First&lt;/li&gt;<br>&lt;/ol&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Strong</h4>
+                        <code>&lt;strong&gt;</code>
+                        <p>Makes text bold (important)</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;strong&gt;Bold text&lt;/strong&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Emphasis</h4>
+                        <code>&lt;em&gt;</code>
+                        <p>Makes text italic (emphasized)</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;em&gt;Italic text&lt;/em&gt;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Break</h4>
+                        <code>&lt;br&gt;</code>
+                        <p>Line break (self-closing)</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>Line 1&lt;br&gt;Line 2</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Horizontal Rule</h4>
+                        <code>&lt;hr&gt;</code>
+                        <p>Horizontal line (self-closing)</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>&lt;hr&gt;</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="attributes" class="lesson-section">
+            <h2>⚙️ HTML Attributes</h2>
+            <div class="content-box">
+                <p>Attributes provide additional information about HTML elements. They go inside the opening tag:</p>
+                
+                <div class="code-example">
+                    <pre><code>&lt;tagname attribute="value"&gt;Content&lt;/tagname&gt;</code></pre>
+                </div>
+
+                <h3>Common Attributes:</h3>
+                <div class="attributes-list">
+                    <div class="attribute-item">
+                        <strong>href</strong>
+                        <p>Specifies the URL for links</p>
+                        <code>&lt;a href="https://example.com"&gt;Link&lt;/a&gt;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>src</strong>
+                        <p>Specifies the source file for images</p>
+                        <code>&lt;img src="image.jpg"&gt;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>alt</strong>
+                        <p>Alternative text for images</p>
+                        <code>&lt;img src="photo.jpg" alt="A beautiful sunset"&gt;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>id</strong>
+                        <p>Unique identifier for an element</p>
+                        <code>&lt;div id="header"&gt;...&lt;/div&gt;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>class</strong>
+                        <p>Assigns one or more class names</p>
+                        <code>&lt;p class="intro highlight"&gt;Text&lt;/p&gt;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>style</strong>
+                        <p>Inline CSS styling</p>
+                        <code>&lt;p style="color: red;"&gt;Red text&lt;/p&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="practice" class="lesson-section">
+            <h2>✏️ Practice Exercise</h2>
+            <div class="content-box">
+                <div class="exercise-box">
+                    <h3>🎯 Challenge: Create Your First Webpage</h3>
+                    <p>Create an HTML file with the following:</p>
+                    <ol>
+                        <li>A main heading with your name</li>
+                        <li>A paragraph about yourself</li>
+                        <li>An unordered list of your hobbies</li>
+                        <li>A link to your favorite website</li>
+                        <li>An image (can be any image URL)</li>
+                    </ol>
+
+                    <div class="hint-box">
+                        <strong>💡 Hint:</strong> Use the tags you learned: &lt;h1&gt;, &lt;p&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;a&gt;, &lt;img&gt;
+                    </div>
+                </div>
+
+                <div class="solution-box">
+                    <h4>📋 Example Solution:</h4>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;About Me&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;John Doe&lt;/h1&gt;
+    &lt;p&gt;I'm a web development student learning HTML and CSS!&lt;/p&gt;
+    
+    &lt;h2&gt;My Hobbies&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Coding&lt;/li&gt;
+        &lt;li&gt;Reading&lt;/li&gt;
+        &lt;li&gt;Gaming&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;a href="https://github.com"&gt;Visit GitHub&lt;/a&gt;
+    
+    &lt;img src="https://via.placeholder.com/300" alt="Placeholder image"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="entities" class="lesson-section">
+            <h2>🔤 HTML Entities (Special Characters)</h2>
+            <div class="content-box">
+                <p><strong>HTML entities</strong> are special codes used to display characters that have special meaning in HTML or characters that aren't on your keyboard.</p>
+
+                <div class="info-box">
+                    <strong>💡 Why do we need them?</strong> If you want to <em>show</em> HTML code as text (like in this tutorial), you can't just type <code>&lt;div&gt;</code> because the browser will think it's an actual HTML tag! Instead, we use entities.
+                </div>
+
+                <h3>Common HTML Entities:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>&amp;lt;</h4>
+                        <p>Displays: <strong>&lt;</strong></p>
+                        <p>Less than sign</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;gt;</h4>
+                        <p>Displays: <strong>&gt;</strong></p>
+                        <p>Greater than sign</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;amp;</h4>
+                        <p>Displays: <strong>&amp;</strong></p>
+                        <p>Ampersand</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;quot;</h4>
+                        <p>Displays: <strong>"</strong></p>
+                        <p>Quotation mark</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;apos;</h4>
+                        <p>Displays: <strong>'</strong></p>
+                        <p>Apostrophe</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;nbsp;</h4>
+                        <p>Displays: <strong> </strong></p>
+                        <p>Non-breaking space</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;copy;</h4>
+                        <p>Displays: <strong>©</strong></p>
+                        <p>Copyright symbol</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;reg;</h4>
+                        <p>Displays: <strong>®</strong></p>
+                        <p>Registered trademark</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;trade;</h4>
+                        <p>Displays: <strong>™</strong></p>
+                        <p>Trademark symbol</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;euro;</h4>
+                        <p>Displays: <strong>€</strong></p>
+                        <p>Euro sign</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;pound;</h4>
+                        <p>Displays: <strong>£</strong></p>
+                        <p>Pound sign</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>&amp;hearts;</h4>
+                        <p>Displays: <strong>♥</strong></p>
+                        <p>Heart symbol</p>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h4>Example: Using HTML Entities</h4>
+                    <pre><code>&lt;!-- To display: &lt;div&gt;Hello&lt;/div&gt; as text --&gt;
+&lt;p&gt;Use &amp;lt;div&amp;gt;Hello&amp;lt;/div&amp;gt; to create a div element.&lt;/p&gt;
+
+&lt;!-- Copyright notice --&gt;
+&lt;p&gt;&amp;copy; 2025 My Company. All rights reserved.&lt;/p&gt;
+
+&lt;!-- Special characters --&gt;
+&lt;p&gt;Price: 5 &amp;euro; or 4 &amp;pound;&lt;/p&gt;</code></pre>
+                </div>
+
+                <div class="info-box">
+                    <strong>🎯 Remember:</strong> Throughout this tutorial, whenever you see code examples with <code>&amp;lt;</code> and <code>&amp;gt;</code>, we're using HTML entities to <em>show you the code</em> rather than having the browser execute it!
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>HTML is a markup language that structures web content</li>
+                <li>Every HTML document has a standard structure: DOCTYPE, html, head, body</li>
+                <li>Tags define elements and usually come in pairs (opening and closing)</li>
+                <li>Attributes provide additional information about elements</li>
+                <li>HTML entities display special characters (like &lt; &gt; &amp;)</li>
+                <li>Practice is essential—build real pages to learn!</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="index.html" class="nav-btn">← Back to Home</a>
+            <a href="02-css-basics.html" class="nav-btn next">Next: CSS Basics →</a>
+        </footer>
+    </div>
+</body>
+</html>

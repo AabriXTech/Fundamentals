@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables - Complete Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        .intro {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+        }
+
+        .intro h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .table-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .table-card {
+            background: white;
+            border: 2px solid #f0f0f0;
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .table-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            border-color: #667eea;
+        }
+
+        .table-card h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .table-card .level {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .level.beginner {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .level.intermediate {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .level.advanced {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .table-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .table-card ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .table-card li {
+            padding: 5px 0;
+            color: #555;
+        }
+
+        .table-card li::before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .view-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .view-btn:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #6c757d;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: #5a6268;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 HTML Tables - Complete Guide</h1>
+        <p class="subtitle">Master HTML tables from basic to advanced with 6 comprehensive examples</p>
+
+        <div class="intro">
+            <h2>🎯 What You'll Learn</h2>
+            <p>Tables are essential for displaying structured data in rows and columns. This collection covers everything from simple tables to complex data tables with interactive features.</p>
+            <ul style="margin-top: 15px; list-style: none;">
+                <li style="padding: 5px 0;">✓ Basic table structure and syntax</li>
+                <li style="padding: 5px 0;">✓ Styling tables with CSS</li>
+                <li style="padding: 5px 0;">✓ Creating responsive tables</li>
+                <li style="padding: 5px 0;">✓ Using colspan and rowspan</li>
+                <li style="padding: 5px 0;">✓ Adding interactivity with JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="table-grid">
+            <div class="table-card" onclick="window.location='01-basic-table.html'">
+                <span class="level beginner">Beginner</span>
+                <h3>1. Basic Table</h3>
+                <p>Learn the fundamentals of HTML tables with a simple student list example.</p>
+                <ul>
+                    <li>Table structure (table, tr, th, td)</li>
+                    <li>Headers and data rows</li>
+                    <li>Basic CSS styling</li>
+                    <li>Zebra striping</li>
+                </ul>
+                <a href="01-basic-table.html" class="view-btn">View Example →</a>
+            </div>
+
+            <div class="table-card" onclick="window.location='02-styled-table.html'">
+                <span class="level beginner">Beginner</span>
+                <h3>2. Styled Table</h3>
+                <p>Beautiful table with gradient headers, hover effects, and status badges.</p>
+                <ul>
+                    <li>Gradient backgrounds</li>
+                    <li>Hover animations</li>
+                    <li>Status badges</li>
+                    <li>Box shadows</li>
+                </ul>
+                <a href="02-styled-table.html" class="view-btn">View Example →</a>
+            </div>
+
+            <div class="table-card" onclick="window.location='03-pricing-table.html'">
+                <span class="level intermediate">Intermediate</span>
+                <h3>3. Pricing Table</h3>
+                <p>Professional pricing comparison table with featured plan highlighting.</p>
+                <ul>
+                    <li>Multi-column comparison</li>
+                    <li>Featured plan styling</li>
+                    <li>Check/cross symbols</li>
+                    <li>Call-to-action buttons</li>
+                </ul>
+                <a href="03-pricing-table.html" class="view-btn">View Example →</a>
+            </div>
+
+            <div class="table-card" onclick="window.location='04-responsive-table.html'">
+                <span class="level intermediate">Intermediate</span>
+                <h3>4. Responsive Table</h3>
+                <p>Mobile-friendly table that transforms into cards on small screens.</p>
+                <ul>
+                    <li>Mobile-first design</li>
+                    <li>Card layout on mobile</li>
+                    <li>Data labels</li>
+                    <li>Media queries</li>
+                </ul>
+                <a href="04-responsive-table.html" class="view-btn">View Example →</a>
+            </div>
+
+            <div class="table-card" onclick="window.location='05-data-table.html'">
+                <span class="level advanced">Advanced</span>
+                <h3>5. Data Table</h3>
+                <p>Feature-rich table with search, sorting, progress bars, and badges.</p>
+                <ul>
+                    <li>Search functionality</li>
+                    <li>Sortable columns</li>
+                    <li>Progress bars</li>
+                    <li>JavaScript interactivity</li>
+                </ul>
+                <a href="05-data-table.html" class="view-btn">View Example →</a>
+            </div>
+
+            <div class="table-card" onclick="window.location='06-advanced-table.html'">
+                <span class="level advanced">Advanced</span>
+                <h3>6. Advanced Table</h3>
+                <p>Complex table using colspan and rowspan for merged cells.</p>
+                <ul>
+                    <li>Colspan (horizontal merge)</li>
+                    <li>Rowspan (vertical merge)</li>
+                    <li>Complex layouts</li>
+                    <li>Schedule/report tables</li>
+                </ul>
+                <a href="06-advanced-table.html" class="view-btn">View Example →</a>
+            </div>
+        </div>
+
+        <a href="../index.html" class="back-link">← Back to Main Course</a>
+    </div>
+</body>
+</html>

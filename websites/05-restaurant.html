@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website - Advanced</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { font-family: 'Georgia', serif; color: #333; }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23c49b63" width="100" height="100"/></svg>');
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero h1 { font-size: 4rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.5rem; margin-bottom: 2rem; }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #c49b63;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover { background: #a67c52; }
+        
+        /* Menu */
+        .menu {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .menu h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 3rem;
+            color: #c49b63;
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+        
+        .menu-item {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 1.5rem;
+        }
+        
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+        
+        .menu-item h3 { color: #333; }
+        .menu-price { color: #c49b63; font-weight: bold; font-size: 1.2rem; }
+        .menu-description { color: #666; line-height: 1.6; }
+        
+        /* Gallery */
+        .gallery {
+            padding: 5rem 2rem;
+            background: #f5f5f5;
+        }
+        
+        .gallery h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 3rem;
+            color: #c49b63;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .gallery-item {
+            height: 250px;
+            background: linear-gradient(135deg, #c49b63, #a67c52);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover { transform: scale(1.05); }
+        
+        /* Reservation */
+        .reservation {
+            padding: 5rem 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .reservation h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: #c49b63;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        button[type="submit"] {
+            width: 100%;
+            padding: 1rem;
+            background: #c49b63;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .menu h2, .gallery h2, .reservation h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div>
+            <h1>🍽️ Delicious Restaurant</h1>
+            <p>Experience Fine Dining at Its Best</p>
+            <a href="#reservation" class="btn">Reserve a Table</a>
+        </div>
+    </section>
+
+    <section class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div>
+                <h3 style="color: #c49b63; margin-bottom: 2rem;">Appetizers</h3>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Bruschetta</h3>
+                        <span class="menu-price">$12</span>
+                    </div>
+                    <p class="menu-description">Toasted bread with fresh tomatoes, basil, and olive oil</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Caesar Salad</h3>
+                        <span class="menu-price">$14</span>
+                    </div>
+                    <p class="menu-description">Crisp romaine with parmesan and house-made dressing</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="color: #c49b63; margin-bottom: 2rem;">Main Course</h3>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Grilled Salmon</h3>
+                        <span class="menu-price">$28</span>
+                    </div>
+                    <p class="menu-description">Fresh Atlantic salmon with seasonal vegetables</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Ribeye Steak</h3>
+                        <span class="menu-price">$35</span>
+                    </div>
+                    <p class="menu-description">12oz premium cut with garlic butter</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="color: #c49b63; margin-bottom: 2rem;">Desserts</h3>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Tiramisu</h3>
+                        <span class="menu-price">$10</span>
+                    </div>
+                    <p class="menu-description">Classic Italian dessert with espresso</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-header">
+                        <h3>Chocolate Lava Cake</h3>
+                        <span class="menu-price">$12</span>
+                    </div>
+                    <p class="menu-description">Warm chocolate cake with vanilla ice cream</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">🍝</div>
+            <div class="gallery-item">🍕</div>
+            <div class="gallery-item">🥗</div>
+            <div class="gallery-item">🍰</div>
+            <div class="gallery-item">🍷</div>
+            <div class="gallery-item">☕</div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <h2>Make a Reservation</h2>
+        <form>
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" required>
+            </div>
+            <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" required>
+            </div>
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label>Time</label>
+                <input type="time" required>
+            </div>
+            <div class="form-group">
+                <label>Number of Guests</label>
+                <select required>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4 People</option>
+                    <option>5+ People</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Special Requests</label>
+                <textarea rows="4"></textarea>
+            </div>
+            <button type="submit">Book Table</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>📍 123 Main Street, City</p>
+        <p>📞 (555) 123-4567</p>
+        <p>&copy; 2025 Delicious Restaurant</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elements Deep Dive</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>🔍 Lesson 3: HTML Elements Deep Dive</h1>
+            <p>Master semantic HTML, forms, tables, and media with tons of examples</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🏗️ Semantic HTML</h2>
+            <div class="content-box">
+                <p><strong>Semantic HTML</strong> uses meaningful tags. Better for SEO, accessibility, and code quality!</p>
+
+                <div class="code-example">
+                    <h4>Complete Semantic Page Structure</h4>
+                    <pre><code>&lt;header&gt;
+    &lt;h1&gt;My Blog&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href="#home"&gt;Home&lt;/a&gt;
+        &lt;a href="#about"&gt;About&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Blog Post Title&lt;/h2&gt;
+        &lt;p&gt;Content here...&lt;/p&gt;
+    &lt;/article&gt;
+    
+    &lt;aside&gt;
+        &lt;h3&gt;Sidebar&lt;/h3&gt;
+    &lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;&copy; 2025&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📝 Forms - 20+ Examples</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Complete Contact Form</h4>
+                    <pre><code>&lt;form action="/submit" method="POST"&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" required&gt;
+    
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" required&gt;
+    
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" rows="5"&gt;&lt;/textarea&gt;
+    
+    &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+
+                <h3>All Input Types:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>Text Input</h4>
+                        <code>&lt;input type="text"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Email</h4>
+                        <code>&lt;input type="email"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Password</h4>
+                        <code>&lt;input type="password"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Number</h4>
+                        <code>&lt;input type="number" min="1" max="10"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Date</h4>
+                        <code>&lt;input type="date"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Color Picker</h4>
+                        <code>&lt;input type="color"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Range Slider</h4>
+                        <code>&lt;input type="range" min="0" max="100"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Checkbox</h4>
+                        <code>&lt;input type="checkbox"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>Radio Button</h4>
+                        <code>&lt;input type="radio" name="group"&gt;</code>
+                    </div>
+                    <div class="tag-card">
+                        <h4>File Upload</h4>
+                        <code>&lt;input type="file"&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>📊 Tables</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Complete Table Example</h4>
+                    <pre><code>&lt;table&gt;
+    &lt;caption&gt;Student Grades&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Name&lt;/th&gt;
+            &lt;th&gt;Math&lt;/th&gt;
+            &lt;th&gt;Science&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;John&lt;/td&gt;
+            &lt;td&gt;95&lt;/td&gt;
+            &lt;td&gt;88&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎬 Media Elements</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Images</h4>
+                    <pre><code>&lt;img src="photo.jpg" alt="Description" width="300"&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Video</h4>
+                    <pre><code>&lt;video controls width="640"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Audio</h4>
+                    <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="02-css-basics.html" class="nav-btn">← Previous</a>
+            <a href="04-css-styling.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

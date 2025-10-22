@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Create - 15+ Examples</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>🛠️ Lesson 8: How to Create - 15+ Examples</h1>
+            <p>Step-by-step code for common web components</p>
+        </header>
+
+        <nav class="lesson-nav">
+            <a href="#button">Button</a>
+            <a href="#card">Card</a>
+            <a href="#navbar">Navbar</a>
+            <a href="#hero">Hero</a>
+            <a href="#form">Form</a>
+            <a href="#footer">Footer</a>
+            <a href="#modal">Modal</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#testimonial">Testimonial</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#accordion">Accordion</a>
+            <a href="#tooltip">Tooltip</a>
+            <a href="#breadcrumb">Breadcrumb</a>
+            <a href="#badge">Badge</a>
+            <a href="#timeline">Timeline</a>
+        </nav>
+
+        <section id="button" class="lesson-section">
+            <h2>1. How to Create a Button</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;!-- HTML --&gt;
+&lt;button class="btn"&gt;Click Me&lt;/button&gt;
+
+&lt;!-- CSS --&gt;
+.btn {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.btn:hover { transform: translateY(-2px); }</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="card" class="lesson-section">
+            <h2>2. How to Create a Card</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="card"&gt;
+    &lt;img src="image.jpg" alt="Card"&gt;
+    &lt;div class="card-body"&gt;
+        &lt;h3&gt;Title&lt;/h3&gt;
+        &lt;p&gt;Description&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+.card:hover { transform: translateY(-10px); }</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="navbar" class="lesson-section">
+            <h2>3. How to Create a Navigation Bar</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;nav class="navbar"&gt;
+    &lt;div class="logo"&gt;Brand&lt;/div&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.navbar ul { display: flex; gap: 30px; }</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="hero" class="lesson-section">
+            <h2>4. How to Create a Hero Section</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;section class="hero"&gt;
+    &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;p&gt;Subtitle&lt;/p&gt;
+    &lt;button&gt;Get Started&lt;/button&gt;
+&lt;/section&gt;
+
+.hero {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="form" class="lesson-section">
+            <h2>5. How to Create a Contact Form</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;form&gt;
+    &lt;input type="text" placeholder="Name"&gt;
+    &lt;input type="email" placeholder="Email"&gt;
+    &lt;textarea placeholder="Message"&gt;&lt;/textarea&gt;
+    &lt;button&gt;Send&lt;/button&gt;
+&lt;/form&gt;
+
+form { max-width: 500px; padding: 30px; }
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="footer" class="lesson-section">
+            <h2>6. How to Create a Footer</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;footer class="footer"&gt;
+    &lt;div class="footer-content"&gt;
+        &lt;div class="footer-col"&gt;
+            &lt;h3&gt;About&lt;/h3&gt;
+            &lt;p&gt;Company info&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="footer-col"&gt;
+            &lt;h3&gt;Links&lt;/h3&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;p&gt;&copy; 2025 Company&lt;/p&gt;
+&lt;/footer&gt;
+
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+}
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="modal" class="lesson-section">
+            <h2>7. How to Create a Modal</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="modal"&gt;
+    &lt;div class="modal-content"&gt;
+        &lt;span class="close"&gt;&times;&lt;/span&gt;
+        &lt;h2&gt;Modal Title&lt;/h2&gt;
+        &lt;p&gt;Modal content here&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+.modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="lesson-section">
+            <h2>8. How to Create a Pricing Table</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="pricing"&gt;
+    &lt;div class="price-card"&gt;
+        &lt;h3&gt;Basic&lt;/h3&gt;
+        &lt;div class="price"&gt;$9&lt;/div&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Feature 1&lt;/li&gt;
+            &lt;li&gt;Feature 2&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;button&gt;Choose&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.pricing {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.price-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.price {
+    font-size: 48px;
+    color: #667eea;
+    margin: 20px 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonial" class="lesson-section">
+            <h2>9. How to Create Testimonials</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="testimonial"&gt;
+    &lt;img src="avatar.jpg" alt="User"&gt;
+    &lt;p&gt;"Great product!"&lt;/p&gt;
+    &lt;h4&gt;John Doe&lt;/h4&gt;
+    &lt;div class="stars"&gt;★★★★★&lt;/div&gt;
+&lt;/div&gt;
+
+.testimonial {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.testimonial img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+.stars { color: #ffc107; }</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="lesson-section">
+            <h2>10. How to Create an Image Gallery</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="gallery"&gt;
+    &lt;div class="gallery-item"&gt;
+        &lt;img src="img1.jpg" alt="Image 1"&gt;
+    &lt;/div&gt;
+    &lt;div class="gallery-item"&gt;
+        &lt;img src="img2.jpg" alt="Image 2"&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+}
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.gallery-item:hover img {
+    transform: scale(1.1);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="accordion" class="lesson-section">
+            <h2>11. How to Create an Accordion</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;details class="accordion"&gt;
+    &lt;summary&gt;Question 1&lt;/summary&gt;
+    &lt;p&gt;Answer to question 1&lt;/p&gt;
+&lt;/details&gt;
+
+.accordion {
+    background: white;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 10px;
+}
+summary:hover {
+    color: #667eea;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="tooltip" class="lesson-section">
+            <h2>12. How to Create a Tooltip</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;span class="tooltip"&gt;
+    Hover me
+    &lt;span class="tooltiptext"&gt;Tooltip info!&lt;/span&gt;
+&lt;/span&gt;
+
+.tooltip {
+    position: relative;
+    cursor: pointer;
+}
+.tooltiptext {
+    visibility: hidden;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="breadcrumb" class="lesson-section">
+            <h2>13. How to Create Breadcrumbs</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;nav class="breadcrumb"&gt;
+    &lt;a href="#"&gt;Home&lt;/a&gt;
+    &lt;span&gt;/&lt;/span&gt;
+    &lt;a href="#"&gt;Category&lt;/a&gt;
+    &lt;span&gt;/&lt;/span&gt;
+    &lt;span&gt;Current Page&lt;/span&gt;
+&lt;/nav&gt;
+
+.breadcrumb {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+.breadcrumb a {
+    color: #667eea;
+    text-decoration: none;
+}
+.breadcrumb a:hover {
+    text-decoration: underline;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="badge" class="lesson-section">
+            <h2>14. How to Create Badges</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;span class="badge"&gt;New&lt;/span&gt;
+&lt;span class="badge badge-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge badge-danger"&gt;Error&lt;/span&gt;
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #667eea;
+    color: white;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.badge-success { background: #28a745; }
+.badge-danger { background: #dc3545; }</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="lesson-section">
+            <h2>15. How to Create a Timeline</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;div class="timeline"&gt;
+    &lt;div class="timeline-item"&gt;
+        &lt;div class="timeline-dot"&gt;&lt;/div&gt;
+        &lt;div class="timeline-content"&gt;
+            &lt;h3&gt;2025&lt;/h3&gt;
+            &lt;p&gt;Event description&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+.timeline {
+    position: relative;
+    padding-left: 40px;
+}
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #667eea;
+}
+.timeline-dot {
+    position: absolute;
+    left: -35px;
+    width: 20px;
+    height: 20px;
+    background: #667eea;
+    border-radius: 50%;
+}
+.timeline-content {
+    margin-bottom: 30px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="07-practice.html" class="nav-btn">← Previous</a>
+            <a href="index.html" class="nav-btn">Home</a>
+        </footer>
+    </div>
+</body>
+</html>

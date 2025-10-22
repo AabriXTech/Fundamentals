@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics - Learning Guide</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back to Home</a>
+            <h1>🎨 Lesson 2: CSS Basics</h1>
+            <p>Learn to style and beautify your web pages</p>
+        </header>
+
+        <nav class="lesson-nav">
+            <a href="#what-is-css">What is CSS?</a>
+            <a href="#syntax">CSS Syntax</a>
+            <a href="#selectors">Selectors</a>
+            <a href="#properties">Common Properties</a>
+            <a href="#colors">Colors</a>
+            <a href="#practice">Practice</a>
+        </nav>
+
+        <section id="what-is-css" class="lesson-section">
+            <h2>🎯 What is CSS?</h2>
+            <div class="content-box">
+                <p><strong>CSS (Cascading Style Sheets)</strong> is a stylesheet language used to describe the presentation of HTML documents. It controls how elements look and are laid out on the page.</p>
+                
+                <h3>Why Use CSS?</h3>
+                <ul>
+                    <li><strong>Separation of Concerns:</strong> Keep content (HTML) separate from presentation (CSS)</li>
+                    <li><strong>Reusability:</strong> One CSS file can style multiple pages</li>
+                    <li><strong>Maintainability:</strong> Easy to update styles across entire website</li>
+                    <li><strong>Flexibility:</strong> Create responsive, beautiful designs</li>
+                </ul>
+
+                <div class="info-box">
+                    <strong>💡 Fun Fact:</strong> CSS was first proposed in 1994 and released in 1996!
+                </div>
+            </div>
+        </section>
+
+        <section id="syntax" class="lesson-section">
+            <h2>📝 CSS Syntax</h2>
+            <div class="content-box">
+                <p>CSS follows a simple syntax pattern:</p>
+                
+                <div class="code-example">
+                    <h4>Basic CSS Syntax</h4>
+                    <pre><code>selector {
+    property: value;
+    property: value;
+}</code></pre>
+                </div>
+
+                <h3>Breaking It Down:</h3>
+                <div class="breakdown">
+                    <div class="breakdown-item">
+                        <strong>Selector</strong>
+                        <p>Targets which HTML element(s) to style</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>Property</strong>
+                        <p>The aspect you want to change (color, size, etc.)</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>Value</strong>
+                        <p>The setting for that property</p>
+                    </div>
+                    <div class="breakdown-item">
+                        <strong>Declaration</strong>
+                        <p>A property-value pair (e.g., color: blue;)</p>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h4>Real Example</h4>
+                    <pre><code>/* This styles all paragraphs */
+p {
+    color: blue;
+    font-size: 16px;
+    margin: 10px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="selectors" class="lesson-section">
+            <h2>🎯 CSS Selectors</h2>
+            <div class="content-box">
+                <p>Selectors determine which HTML elements your CSS rules apply to.</p>
+
+                <h3>Types of Selectors:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>Element Selector</h4>
+                        <code>p { }</code>
+                        <p>Selects all elements of that type</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>h1 { color: red; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Styles all &lt;h1&gt; elements</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Class Selector</h4>
+                        <code>.classname { }</code>
+                        <p>Selects elements with that class</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>.intro { font-size: 20px; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Styles elements with class="intro"</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>ID Selector</h4>
+                        <code>#idname { }</code>
+                        <p>Selects element with that ID</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>#header { background: blue; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Styles element with id="header"</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Universal Selector</h4>
+                        <code>* { }</code>
+                        <p>Selects all elements</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>* { margin: 0; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Resets margin for all elements</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Descendant Selector</h4>
+                        <code>div p { }</code>
+                        <p>Selects p inside div</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>div p { color: green; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Styles &lt;p&gt; inside &lt;div&gt;</p>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Multiple Selectors</h4>
+                        <code>h1, h2, p { }</code>
+                        <p>Selects multiple elements</p>
+                        <div class="example">
+                            <strong>Example:</strong><br>
+                            <code>h1, h2 { font-family: Arial; }</code>
+                            <p style="margin-top: 8px; font-size: 13px;">Styles both h1 and h2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="properties" class="lesson-section">
+            <h2>⚙️ Common CSS Properties</h2>
+            <div class="content-box">
+                <h3>Text Properties</h3>
+                <div class="attributes-list">
+                    <div class="attribute-item">
+                        <strong>color</strong>
+                        <p>Sets text color</p>
+                        <code>color: red; /* or #ff0000 or rgb(255,0,0) */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>font-size</strong>
+                        <p>Sets text size</p>
+                        <code>font-size: 16px; /* or 1em or 1rem */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>font-family</strong>
+                        <p>Sets font type</p>
+                        <code>font-family: Arial, sans-serif;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>font-weight</strong>
+                        <p>Sets text thickness</p>
+                        <code>font-weight: bold; /* or 700 */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>text-align</strong>
+                        <p>Aligns text horizontally</p>
+                        <code>text-align: center; /* left, right, justify */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>text-decoration</strong>
+                        <p>Adds decoration to text</p>
+                        <code>text-decoration: underline; /* none, line-through */</code>
+                    </div>
+                </div>
+
+                <h3>Box Properties</h3>
+                <div class="attributes-list">
+                    <div class="attribute-item">
+                        <strong>width & height</strong>
+                        <p>Sets element dimensions</p>
+                        <code>width: 300px; height: 200px;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>margin</strong>
+                        <p>Space outside element</p>
+                        <code>margin: 10px; /* top right bottom left */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>padding</strong>
+                        <p>Space inside element</p>
+                        <code>padding: 20px; /* top right bottom left */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>border</strong>
+                        <p>Border around element</p>
+                        <code>border: 2px solid black;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>background-color</strong>
+                        <p>Background color</p>
+                        <code>background-color: lightblue;</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>border-radius</strong>
+                        <p>Rounds corners</p>
+                        <code>border-radius: 10px;</code>
+                    </div>
+                </div>
+
+                <h3>Display & Layout</h3>
+                <div class="attributes-list">
+                    <div class="attribute-item">
+                        <strong>display</strong>
+                        <p>How element is displayed</p>
+                        <code>display: block; /* inline, flex, grid, none */</code>
+                    </div>
+
+                    <div class="attribute-item">
+                        <strong>position</strong>
+                        <p>Positioning method</p>
+                        <code>position: relative; /* absolute, fixed, sticky */</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="colors" class="lesson-section">
+            <h2>🎨 CSS Colors</h2>
+            <div class="content-box">
+                <p>CSS supports multiple ways to define colors:</p>
+
+                <h3>Color Formats:</h3>
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>Color Names</h4>
+                        <p>140 predefined color names</p>
+                        <div class="example">
+                            <code>color: red;<br>color: blue;<br>color: lightgreen;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>Hexadecimal</h4>
+                        <p>6-digit hex code (#RRGGBB)</p>
+                        <div class="example">
+                            <code>color: #ff0000; /* red */<br>color: #00ff00; /* green */<br>color: #0000ff; /* blue */</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>RGB</h4>
+                        <p>Red, Green, Blue values (0-255)</p>
+                        <div class="example">
+                            <code>color: rgb(255, 0, 0);<br>color: rgb(0, 255, 0);<br>color: rgb(0, 0, 255);</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-card">
+                        <h4>RGBA</h4>
+                        <p>RGB with Alpha (transparency)</p>
+                        <div class="example">
+                            <code>color: rgba(255, 0, 0, 0.5);<br>/* 50% transparent red */</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="practice" class="lesson-section">
+            <h2>✏️ Practice Exercise</h2>
+            <div class="content-box">
+                <div class="exercise-box">
+                    <h3>🎯 Challenge: Style Your Webpage</h3>
+                    <p>Take the HTML page you created in Lesson 1 and add CSS styling:</p>
+                    <ol>
+                        <li>Change the heading color to blue</li>
+                        <li>Set paragraph font size to 18px</li>
+                        <li>Add a background color to the body</li>
+                        <li>Style the list items with custom colors</li>
+                        <li>Add padding and margin to elements</li>
+                        <li>Round the corners of the image</li>
+                    </ol>
+
+                    <div class="hint-box">
+                        <strong>💡 Hint:</strong> Create a &lt;style&gt; tag in the &lt;head&gt; or link an external CSS file
+                    </div>
+                </div>
+
+                <div class="solution-box">
+                    <h4>📋 Example Solution:</h4>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Styled Page&lt;/title&gt;
+    &lt;style&gt;
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+        
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        
+        ul {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        li {
+            color: green;
+            margin: 10px 0;
+        }
+        
+        img {
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        a {
+            color: purple;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Your HTML content here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>CSS controls the visual presentation of HTML elements</li>
+                <li>CSS syntax: selector { property: value; }</li>
+                <li>Selectors target elements (element, .class, #id)</li>
+                <li>Common properties: color, font-size, margin, padding, background</li>
+                <li>Colors can be defined using names, hex, RGB, or RGBA</li>
+                <li>Practice combining HTML and CSS to create styled pages</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="01-html-basics.html" class="nav-btn">← Previous: HTML Basics</a>
+            <a href="index.html" class="nav-btn">Back to Home</a>
+        </footer>
+    </div>
+</body>
+</html>

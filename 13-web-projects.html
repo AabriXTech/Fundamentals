@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Web Projects</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>🚀 Lesson 13: Complete Web Projects</h1>
+            <p>Build 10+ complete projects with full code</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>🎯 Project 1: Todo List App</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Complete HTML + CSS + JavaScript</h4>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;style&gt;
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            width: 400px;
+        }
+        h1 { text-align: center; margin-bottom: 20px; }
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+        button {
+            padding: 12px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .todo-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px;
+            background: #f5f5f5;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+        .todo-item.completed {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+        .delete-btn {
+            background: #dc3545;
+            padding: 5px 10px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1&gt;📝 Todo List&lt;/h1&gt;
+        &lt;div class="input-group"&gt;
+            &lt;input type="text" id="todoInput" placeholder="Add new task..."&gt;
+            &lt;button onclick="addTodo()"&gt;Add&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div id="todoList"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script&gt;
+        let todos = [];
+
+        function addTodo() {
+            let input = document.getElementById('todoInput');
+            let text = input.value.trim();
+            
+            if (text) {
+                todos.push({ text, completed: false });
+                input.value = '';
+                renderTodos();
+            }
+        }
+
+        function toggleTodo(index) {
+            todos[index].completed = !todos[index].completed;
+            renderTodos();
+        }
+
+        function deleteTodo(index) {
+            todos.splice(index, 1);
+            renderTodos();
+        }
+
+        function renderTodos() {
+            let list = document.getElementById('todoList');
+            list.innerHTML = '';
+            
+            todos.forEach((todo, index) => {
+                let div = document.createElement('div');
+                div.className = 'todo-item' + (todo.completed ? ' completed' : '');
+                div.innerHTML = `
+                    &lt;span onclick="toggleTodo(${index})" style="cursor: pointer"&gt;
+                        ${todo.text}
+                    &lt;/span&gt;
+                    &lt;button class="delete-btn" onclick="deleteTodo(${index})"&gt;Delete&lt;/button&gt;
+                `;
+                list.appendChild(div);
+            });
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 Project 2: Calculator</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;style&gt;
+        .calculator {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            width: 300px;
+        }
+        .display {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: right;
+            font-size: 24px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            min-height: 60px;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+        .btn {
+            padding: 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #f0f0f0;
+        }
+        .btn:hover { background: #e0e0e0; }
+        .btn-operator { background: #667eea; color: white; }
+        .btn-equals { background: #28a745; color: white; grid-column: span 2; }
+        .btn-clear { background: #dc3545; color: white; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="calculator"&gt;
+        &lt;div class="display" id="display"&gt;0&lt;/div&gt;
+        &lt;div class="buttons"&gt;
+            &lt;button class="btn btn-clear" onclick="clearDisplay()"&gt;C&lt;/button&gt;
+            &lt;button class="btn" onclick="deleteLast()"&gt;DEL&lt;/button&gt;
+            &lt;button class="btn btn-operator" onclick="appendOperator('/')"&gt;÷&lt;/button&gt;
+            &lt;button class="btn btn-operator" onclick="appendOperator('*')"&gt;×&lt;/button&gt;
+            
+            &lt;button class="btn" onclick="appendNumber('7')"&gt;7&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('8')"&gt;8&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('9')"&gt;9&lt;/button&gt;
+            &lt;button class="btn btn-operator" onclick="appendOperator('-')"&gt;-&lt;/button&gt;
+            
+            &lt;button class="btn" onclick="appendNumber('4')"&gt;4&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('5')"&gt;5&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('6')"&gt;6&lt;/button&gt;
+            &lt;button class="btn btn-operator" onclick="appendOperator('+')"&gt;+&lt;/button&gt;
+            
+            &lt;button class="btn" onclick="appendNumber('1')"&gt;1&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('2')"&gt;2&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('3')"&gt;3&lt;/button&gt;
+            &lt;button class="btn" onclick="appendNumber('0')"&gt;0&lt;/button&gt;
+            
+            &lt;button class="btn" onclick="appendNumber('.')"&gt;.&lt;/button&gt;
+            &lt;button class="btn btn-equals" onclick="calculate()"&gt;=&lt;/button&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script&gt;
+        let display = document.getElementById('display');
+        let currentValue = '0';
+
+        function updateDisplay() {
+            display.textContent = currentValue;
+        }
+
+        function appendNumber(num) {
+            if (currentValue === '0') {
+                currentValue = num;
+            } else {
+                currentValue += num;
+            }
+            updateDisplay();
+        }
+
+        function appendOperator(op) {
+            currentValue += ' ' + op + ' ';
+            updateDisplay();
+        }
+
+        function clearDisplay() {
+            currentValue = '0';
+            updateDisplay();
+        }
+
+        function deleteLast() {
+            currentValue = currentValue.slice(0, -1) || '0';
+            updateDisplay();
+        }
+
+        function calculate() {
+            try {
+                currentValue = eval(currentValue).toString();
+            } catch {
+                currentValue = 'Error';
+            }
+            updateDisplay();
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 More Project Ideas</h2>
+            <div class="content-box">
+                <div class="tags-grid">
+                    <div class="tag-card">
+                        <h4>3. Digital Clock</h4>
+                        <p>Real-time clock with date</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>4. Weather App</h4>
+                        <p>Fetch weather data from API</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>5. Quiz App</h4>
+                        <p>Multiple choice questions with score</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>6. Image Slider</h4>
+                        <p>Carousel with prev/next buttons</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>7. Color Picker</h4>
+                        <p>Generate random colors</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>8. Countdown Timer</h4>
+                        <p>Set and countdown time</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>9. Notes App</h4>
+                        <p>Create, edit, delete notes</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>10. Password Generator</h4>
+                        <p>Generate secure passwords</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>11. BMI Calculator</h4>
+                        <p>Calculate body mass index</p>
+                    </div>
+                    <div class="tag-card">
+                        <h4>12. Tip Calculator</h4>
+                        <p>Calculate tips and split bills</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="12-javascript-basics.html" class="nav-btn">← Previous</a>
+            <a href="index.html" class="nav-btn">Back to Home</a>
+        </footer>
+    </div>
+</body>
+</html>

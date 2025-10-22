@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout & Positioning</title>
+    <link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="lesson-header">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>📐 Lesson 5: Layout & Positioning</h1>
+            <p>Master Flexbox, Grid, and positioning techniques</p>
+        </header>
+
+        <section class="lesson-section">
+            <h2>📦 Box Model</h2>
+            <div class="content-box">
+                <p>Every element is a box with content, padding, border, and margin.</p>
+                <div class="code-example">
+                    <pre><code>/* Box model properties */
+.box {
+    width: 300px;
+    height: 200px;
+    padding: 20px;        /* Space inside */
+    border: 2px solid black;
+    margin: 30px;         /* Space outside */
+}
+
+/* Box sizing */
+.box {
+    box-sizing: border-box; /* Include padding and border in width */
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎯 Display Property</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Block - takes full width */
+.block {
+    display: block;
+}
+
+/* Inline - flows with text */
+.inline {
+    display: inline;
+}
+
+/* Inline-block - inline but can have width/height */
+.inline-block {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+}
+
+/* None - hidden */
+.hidden {
+    display: none;
+}
+
+/* Flex - flexible layout */
+.flex {
+    display: flex;
+}
+
+/* Grid - grid layout */
+.grid {
+    display: grid;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🔲 Position Property</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <pre><code>/* Static (default) */
+.static {
+    position: static;
+}
+
+/* Relative - relative to normal position */
+.relative {
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+/* Absolute - relative to nearest positioned ancestor */
+.absolute {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+/* Fixed - relative to viewport */
+.fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* Sticky - switches between relative and fixed */
+.sticky {
+    position: sticky;
+    top: 0;
+}</code></pre>
+                </div>
+
+                <h3>Practical Examples:</h3>
+                <div class="code-example">
+                    <h4>Fixed Navigation Bar</h4>
+                    <pre><code>.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 1000;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Centered Modal</h4>
+                    <pre><code>.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>💪 Flexbox - Complete Guide</h2>
+            <div class="content-box">
+                <p>Flexbox makes it easy to create flexible, responsive layouts!</p>
+
+                <h3>Container Properties:</h3>
+                <div class="code-example">
+                    <pre><code>/* Enable flexbox */
+.container {
+    display: flex;
+}
+
+/* Direction */
+.row { flex-direction: row; }
+.column { flex-direction: column; }
+.row-reverse { flex-direction: row-reverse; }
+.column-reverse { flex-direction: column-reverse; }
+
+/* Justify content (main axis) */
+.start { justify-content: flex-start; }
+.center { justify-content: center; }
+.end { justify-content: flex-end; }
+.space-between { justify-content: space-between; }
+.space-around { justify-content: space-around; }
+.space-evenly { justify-content: space-evenly; }
+
+/* Align items (cross axis) */
+.align-start { align-items: flex-start; }
+.align-center { align-items: center; }
+.align-end { align-items: flex-end; }
+.align-stretch { align-items: stretch; }
+
+/* Wrap */
+.wrap { flex-wrap: wrap; }
+.nowrap { flex-wrap: nowrap; }
+
+/* Gap */
+.gap {
+    gap: 20px;
+}</code></pre>
+                </div>
+
+                <h3>Item Properties:</h3>
+                <div class="code-example">
+                    <pre><code>/* Flex grow */
+.item {
+    flex-grow: 1; /* Take up remaining space */
+}
+
+/* Flex shrink */
+.item {
+    flex-shrink: 0; /* Don't shrink */
+}
+
+/* Flex basis */
+.item {
+    flex-basis: 200px; /* Starting size */
+}
+
+/* Shorthand */
+.item {
+    flex: 1 0 200px; /* grow shrink basis */
+}
+
+/* Align self */
+.item {
+    align-self: center;
+}</code></pre>
+                </div>
+
+                <h3>Flexbox Examples:</h3>
+                <div class="code-example">
+                    <h4>Horizontal Navigation</h4>
+                    <pre><code>.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Card Grid</h4>
+                    <pre><code>.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 300px; /* Grow, shrink, min 300px */
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Centered Content</h4>
+                    <pre><code>.center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎨 CSS Grid - Complete Guide</h2>
+            <div class="content-box">
+                <p>Grid is perfect for 2D layouts with rows and columns!</p>
+
+                <div class="code-example">
+                    <h4>Basic Grid</h4>
+                    <pre><code>.grid {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 100px 100px;
+    gap: 20px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Responsive Grid with Repeat</h4>
+                    <pre><code>.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Auto-fit Grid</h4>
+                    <pre><code>.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Grid Areas</h4>
+                    <pre><code>.grid {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "sidebar main main"
+        "footer footer footer";
+    gap: 20px;
+}
+
+.header { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.main { grid-area: main; }
+.footer { grid-area: footer; }</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Item Placement</h4>
+                    <pre><code>/* Span columns */
+.item {
+    grid-column: span 2;
+}
+
+/* Span rows */
+.item {
+    grid-row: span 3;
+}
+
+/* Specific placement */
+.item {
+    grid-column: 1 / 3; /* Start at 1, end at 3 */
+    grid-row: 2 / 4;
+}</code></pre>
+                </div>
+
+                <h3>Grid Examples:</h3>
+                <div class="code-example">
+                    <h4>Photo Gallery</h4>
+                    <pre><code>.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Dashboard Layout</h4>
+                    <pre><code>.dashboard {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: 60px 1fr 40px;
+    height: 100vh;
+    gap: 0;
+}
+
+.header {
+    grid-column: 1 / -1;
+}
+
+.sidebar {
+    grid-row: 2 / 3;
+}
+
+.main {
+    grid-row: 2 / 3;
+}
+
+.footer {
+    grid-column: 1 / -1;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="lesson-section">
+            <h2>🎪 Common Layout Patterns</h2>
+            <div class="content-box">
+                <div class="code-example">
+                    <h4>Holy Grail Layout</h4>
+                    <pre><code>.container {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Card Layout</h4>
+                    <pre><code>.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h4>Sidebar Layout</h4>
+                    <pre><code>.layout {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background: #f0f0f0;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="key-takeaways">
+            <h2>🎓 Key Takeaways</h2>
+            <ul>
+                <li>Box model: content, padding, border, margin</li>
+                <li>Position: static, relative, absolute, fixed, sticky</li>
+                <li>Flexbox: perfect for 1D layouts (rows or columns)</li>
+                <li>Grid: perfect for 2D layouts (rows and columns)</li>
+                <li>Use flexbox for navigation, cards, centering</li>
+                <li>Use grid for page layouts, galleries, dashboards</li>
+            </ul>
+        </section>
+
+        <footer class="lesson-footer">
+            <a href="04-css-styling.html" class="nav-btn">← Previous</a>
+            <a href="06-responsive.html" class="nav-btn next">Next →</a>
+        </footer>
+    </div>
+</body>
+</html>

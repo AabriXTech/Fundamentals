@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Websites Collection - 10+ Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.3rem;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: #667eea;
+            margin: 40px 0 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .websites-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .website-card {
+            background: white;
+            border: 2px solid #f0f0f0;
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .website-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+            border-color: #667eea;
+        }
+
+        .website-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .website-card h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .level-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .level-badge.basic {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .level-badge.advanced {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .website-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .features li {
+            padding: 5px 0;
+            color: #555;
+        }
+
+        .features li::before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .view-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .view-btn:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #6c757d;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: #5a6268;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .websites-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Complete Websites Collection</h1>
+        <p class="subtitle">10+ fully responsive, ready-to-use website templates</p>
+
+        <h2 class="section-title">📝 Basic Websites (3)</h2>
+        <div class="websites-grid">
+            <div class="website-card" onclick="window.location='01-personal-portfolio.html'">
+                <div class="website-number">1</div>
+                <span class="level-badge basic">Basic</span>
+                <h3>Personal Portfolio</h3>
+                <p>Clean and professional portfolio website with sections for about, skills, projects, and contact.</p>
+                <ul class="features">
+                    <li>Responsive design</li>
+                    <li>Smooth scrolling navigation</li>
+                    <li>Project showcase grid</li>
+                    <li>Contact form</li>
+                </ul>
+                <a href="01-personal-portfolio.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='02-blog-site.html'">
+                <div class="website-number">2</div>
+                <span class="level-badge basic">Basic</span>
+                <h3>Blog Website</h3>
+                <p>Simple and elegant blog layout with posts, sidebar, and categories.</p>
+                <ul class="features">
+                    <li>Blog post cards</li>
+                    <li>Sidebar widgets</li>
+                    <li>Category navigation</li>
+                    <li>Clean typography</li>
+                </ul>
+                <a href="02-blog-site.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='03-landing-page.html'">
+                <div class="website-number">3</div>
+                <span class="level-badge basic">Basic</span>
+                <h3>Product Landing Page</h3>
+                <p>Modern landing page with hero section, features, and pricing tables.</p>
+                <ul class="features">
+                    <li>Full-screen hero</li>
+                    <li>Feature grid</li>
+                    <li>Pricing comparison</li>
+                    <li>CTA sections</li>
+                </ul>
+                <a href="03-landing-page.html" class="view-btn">View Website →</a>
+            </div>
+        </div>
+
+        <h2 class="section-title">🚀 Advanced Websites (7)</h2>
+        <div class="websites-grid">
+            <div class="website-card" onclick="window.location='04-ecommerce-store.html'">
+                <div class="website-number">4</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>E-commerce Store</h3>
+                <p>Full-featured online store with product grid, filters, and shopping cart.</p>
+                <ul class="features">
+                    <li>Product catalog</li>
+                    <li>Filter sidebar</li>
+                    <li>Shopping cart icon</li>
+                    <li>Product ratings</li>
+                </ul>
+                <a href="04-ecommerce-store.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='05-restaurant.html'">
+                <div class="website-number">5</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Restaurant Website</h3>
+                <p>Beautiful restaurant site with menu, gallery, and reservation system.</p>
+                <ul class="features">
+                    <li>Interactive menu</li>
+                    <li>Photo gallery</li>
+                    <li>Reservation form</li>
+                    <li>Full-screen hero</li>
+                </ul>
+                <a href="05-restaurant.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='06-dashboard.html'">
+                <div class="website-number">6</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Business Dashboard</h3>
+                <p>Professional admin dashboard with charts, tables, and analytics.</p>
+                <ul class="features">
+                    <li>Statistics cards</li>
+                    <li>Data tables</li>
+                    <li>Sidebar navigation</li>
+                    <li>Chart placeholders</li>
+                </ul>
+                <a href="06-dashboard.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='07-photography.html'">
+                <div class="website-number">7</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Photography Portfolio</h3>
+                <p>Stunning portfolio for photographers with masonry gallery.</p>
+                <ul class="features">
+                    <li>Masonry grid layout</li>
+                    <li>Hover overlays</li>
+                    <li>Category filters</li>
+                    <li>Dark theme</li>
+                </ul>
+                <a href="07-photography.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='08-real-estate.html'">
+                <div class="website-number">8</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Real Estate Listing</h3>
+                <p>Property listing website with search, filters, and property details.</p>
+                <ul class="features">
+                    <li>Property cards</li>
+                    <li>Advanced search</li>
+                    <li>Price filters</li>
+                    <li>Property features</li>
+                </ul>
+                <a href="08-real-estate.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='09-fitness-gym.html'">
+                <div class="website-number">9</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Fitness Gym Website</h3>
+                <p>Dynamic gym website with class schedules, trainers, and membership plans.</p>
+                <ul class="features">
+                    <li>Class schedule table</li>
+                    <li>Trainer profiles</li>
+                    <li>Membership pricing</li>
+                    <li>Class cards</li>
+                </ul>
+                <a href="09-fitness-gym.html" class="view-btn">View Website →</a>
+            </div>
+
+            <div class="website-card" onclick="window.location='10-travel-agency.html'">
+                <div class="website-number">10</div>
+                <span class="level-badge advanced">Advanced</span>
+                <h3>Travel Agency</h3>
+                <p>Travel booking website with destinations, packages, and testimonials.</p>
+                <ul class="features">
+                    <li>Destination cards</li>
+                    <li>Tour packages</li>
+                    <li>Booking forms</li>
+                    <li>Testimonials</li>
+                </ul>
+                <a href="10-travel-agency.html" class="view-btn">View Website →</a>
+            </div>
+        </div>
+
+        <a href="../index.html" class="back-link">← Back to Main Course</a>
+    </div>
+</body>
+</html>

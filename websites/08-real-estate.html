@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Listing - Advanced</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { font-family: Arial, sans-serif; background: #f5f5f5; }
+        
+        /* Header */
+        header {
+            background: white;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+        
+        nav a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        /* Search */
+        .search-section {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            padding: 4rem 2rem;
+            text-align: center;
+            color: white;
+        }
+        
+        .search-section h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .search-box {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .search-box input,
+        .search-box select {
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .search-box button {
+            padding: 0.75rem 2rem;
+            background: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        /* Properties */
+        .properties {
+            max-width: 1400px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        
+        .properties h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #333;
+        }
+        
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .property-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .property-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .property-image {
+            height: 250px;
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            position: relative;
+        }
+        
+        .property-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: #e74c3c;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+        
+        .property-info {
+            padding: 1.5rem;
+        }
+        
+        .property-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2ecc71;
+            margin-bottom: 0.5rem;
+        }
+        
+        .property-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .property-location {
+            color: #7f8c8d;
+            margin-bottom: 1rem;
+        }
+        
+        .property-features {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .property-features span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .view-details {
+            width: 100%;
+            padding: 0.75rem;
+            background: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .search-section h1 { font-size: 2rem; }
+            .search-box { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🏠 RealEstate</div>
+            <nav>
+                <a href="#">Buy</a>
+                <a href="#">Rent</a>
+                <a href="#">Sell</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="search-section">
+        <h1>Find Your Dream Home</h1>
+        <p>Search from thousands of properties</p>
+        
+        <div class="search-box">
+            <input type="text" placeholder="Location">
+            <select>
+                <option>Property Type</option>
+                <option>House</option>
+                <option>Apartment</option>
+                <option>Condo</option>
+            </select>
+            <select>
+                <option>Price Range</option>
+                <option>Under $200k</option>
+                <option>$200k - $500k</option>
+                <option>Over $500k</option>
+            </select>
+            <button>Search</button>
+        </div>
+    </section>
+
+    <section class="properties">
+        <h2>Featured Properties</h2>
+        <div class="properties-grid">
+            <div class="property-card">
+                <div class="property-image">
+                    🏡
+                    <span class="property-badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$450,000</div>
+                    <h3 class="property-title">Modern Family Home</h3>
+                    <p class="property-location">📍 123 Main St, Springfield</p>
+                    <div class="property-features">
+                        <span>🛏️ 4 Beds</span>
+                        <span>🚿 3 Baths</span>
+                        <span>📏 2,500 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="property-image">
+                    🏢
+                    <span class="property-badge">For Rent</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$2,500/mo</div>
+                    <h3 class="property-title">Downtown Apartment</h3>
+                    <p class="property-location">📍 456 Oak Ave, Downtown</p>
+                    <div class="property-features">
+                        <span>🛏️ 2 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>📏 1,200 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="property-image">
+                    🏘️
+                    <span class="property-badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$325,000</div>
+                    <h3 class="property-title">Cozy Suburban House</h3>
+                    <p class="property-location">📍 789 Elm St, Suburbs</p>
+                    <div class="property-features">
+                        <span>🛏️ 3 Beds</span>
+                        <span>🚿 2 Baths</span>
+                        <span>📏 1,800 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="property-image">
+                    🏰
+                    <span class="property-badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$850,000</div>
+                    <h3 class="property-title">Luxury Villa</h3>
+                    <p class="property-location">📍 321 Beach Rd, Coastal</p>
+                    <div class="property-features">
+                        <span>🛏️ 5 Beds</span>
+                        <span>🚿 4 Baths</span>
+                        <span>📏 4,000 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="property-image">
+                    🏙️
+                    <span class="property-badge">For Rent</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$1,800/mo</div>
+                    <h3 class="property-title">City Center Condo</h3>
+                    <p class="property-location">📍 555 Park Ave, City</p>
+                    <div class="property-features">
+                        <span>🛏️ 1 Bed</span>
+                        <span>🚿 1 Bath</span>
+                        <span>📏 850 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="property-image">
+                    🏠
+                    <span class="property-badge">For Sale</span>
+                </div>
+                <div class="property-info">
+                    <div class="property-price">$275,000</div>
+                    <h3 class="property-title">Starter Home</h3>
+                    <p class="property-location">📍 888 Pine St, Neighborhood</p>
+                    <div class="property-features">
+                        <span>🛏️ 2 Beds</span>
+                        <span>🚿 1 Bath</span>
+                        <span>📏 1,100 sqft</span>
+                    </div>
+                    <button class="view-details">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 RealEstate. All rights reserved.</p>
+    </footer>
+</body>
+</html>
